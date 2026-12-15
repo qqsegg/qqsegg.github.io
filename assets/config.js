@@ -1,5 +1,5 @@
 window.YANGU_CONFIG = {
-  webhookUrl: "",
+  webhookUrl: "https://script.google.com/macros/s/AKfycbyX6Fs47bf8MxO93K71GTrScRyz9EhoCKMHC9AzmFDwx3dGrxKCaUBv1eRyYBnOESUj/exec",
   backupFormSubmitEmail: "yangu8058989@gmail.com",
   lineId: "@yangu",
   lineAddUrl: "https://line.me/R/ti/p/@yangu",
