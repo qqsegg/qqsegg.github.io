@@ -1,0 +1,208 @@
+/* ==========================================================================
+   諺居包租代管｜共用互動腳本（手機導覽、手風琴、全站統一雙層收集名單漏斗）
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  const CFG = Object.assign(
+    {
+      webhookUrl: "",
+      backupFormSubmitEmail: "yangu8058989@gmail.com",
+      lineId: "@yangu",
+      lineAddUrl: "https://line.me/R/ti/p/@yangu",
+      lineOaMessageBase: "https://line.me/R/oaMessage/@yangu/?",
+      phone: "03-8058989",
+      phoneHref: "tel:038058989"
+    },
+    window.YANGU_CONFIG || {}
+  );
+
+  // 1. 手機導覽選單開關
+  function initMobileNav() {
+    const toggle = document.getElementById("navToggle");
+    const menu = document.getElementById("navMobile");
+    if (!toggle || !menu) return;
+    toggle.addEventListener("click", function () {
+      const open = menu.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.textContent = open ? "✕ 關閉" : "☰ 選單";
+    });
+  }
+
+  // 2. FAQ 手風琴展開收合
+  function initAccordions() {
+    const items = document.querySelectorAll(".faq-item");
+    items.forEach(function (item) {
+      const btn = item.querySelector(".faq-btn");
+      const icon = item.querySelector(".faq-icon");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        const isOpen = item.classList.toggle("is-open");
+        btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        if (icon) icon.textContent = isOpen ? "－" : "＋";
+      });
+    });
+  }
+
+  // 3. 收集名單漏斗（單選大按鈕群組 + 驗證 + Webhook/備援 + 原地確認畫面）
+  function initLeadFunnels() {
+    const forms = document.querySelectorAll(".js-yangu-lead-form");
+    forms.forEach(function (form) {
+      // 綁定大按鈕群組
+      form.querySelectorAll(".js-choice-group").forEach(function (group) {
+        const targetName = group.getAttribute("data-target");
+        const hiddenInput = form.querySelector('input[name="' + targetName + '"]');
+        const buttons = group.querySelectorAll("button[data-value]");
+        buttons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            buttons.forEach(function (b) {
+              b.classList.remove("active");
+              b.setAttribute("aria-pressed", "false");
+            });
+            btn.classList.add("active");
+            btn.setAttribute("aria-pressed", "true");
+            if (hiddenInput) {
+              hiddenInput.value = btn.getAttribute("data-value");
+            }
+          });
+        });
+      });
+
+      // 送出事件
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const errorBox = form.querySelector(".js-form-error");
+        const honeypot = form.querySelector('input[name="website_url"]');
+        if (honeypot && honeypot.value.trim() !== "") {
+          // 偵測到機器人填寫蜜罐，靜默略過
+          return;
+        }
+
+        const name = (form.querySelector('input[name="fullName"]').value || "").trim();
+        const phone = (form.querySelector('input[name="phone"]').value || "").trim();
+        const area = (form.querySelector('input[name="area"]').value || "").trim();
+        const address = (form.querySelector('input[name="address"]').value || "").trim();
+        const propertyType = (form.querySelector('input[name="propertyType"]').value || "").trim();
+        const plan = (form.querySelector('input[name="plan"]').value || "請專人建議").trim();
+        const contactTime = (form.querySelector('input[name="contactTime"]').value || "皆可").trim();
+
+        const errors = [];
+        if (!name) errors.push("請填寫「您的全名」");
+        if (!phone || phone.replace(/[^\d]/g, "").length < 7) {
+          errors.push("請填寫正確的「聯絡電話」");
+        }
+        if (!area) errors.push("請選擇房屋位置（花蓮市或吉安鄉）");
+        if (!address) errors.push("請填寫「路段或大約地址」");
+        if (!propertyType) errors.push("請選擇房型需求（整層住家或透天別墅）");
+
+        if (errors.length > 0) {
+          if (errorBox) {
+            errorBox.textContent = "提醒您：" + errors.join("、") + "。";
+            errorBox.classList.add("is-visible");
+            errorBox.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+          return;
+        }
+
+        if (errorBox) {
+          errorBox.classList.remove("is-visible");
+          errorBox.textContent = "";
+        }
+
+        const payload = {
+          submittedAt: new Date().toISOString(),
+          pageTitle: document.title,
+          pageUrl: window.location.href,
+          fullName: name,
+          phone: phone,
+          area: area,
+          address: address,
+          propertyType: propertyType,
+          plan: plan,
+          contactTime: contactTime
+        };
+
+        // 雙重防漏接：若已設定 Google Apps Script Webhook 則非同步送出（不阻擋 UI）
+        if (CFG.webhookUrl && CFG.webhookUrl.trim() !== "") {
+          try {
+            fetch(CFG.webhookUrl, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify(payload)
+            }).catch(function () {});
+          } catch (err) {
+            // 容錯不卡住屋主送出體驗
+          }
+        } else if (CFG.backupFormSubmitEmail) {
+          // 備援背景通報（僅在 https 正式網域嘗試，本地預覽不發外部請求干擾）
+          if (window.location.protocol === "https:") {
+            try {
+              fetch("https://formsubmit.co/ajax/" + encodeURIComponent(CFG.backupFormSubmitEmail), {
+                method: "POST",
+                headers: {
+                  "Content-Type": "application/json",
+                  Accept: "application/json"
+                },
+                body: JSON.stringify({
+                  _subject: "【諺居官網新屋主評估申請】" + area + " " + propertyType + " - " + name,
+                  您的全名: name,
+                  聯絡電話: phone,
+                  房屋位置: area + " " + address,
+                  房型需求: propertyType,
+                  想了解方案: plan,
+                  方便聯絡時段: contactTime,
+                  來源頁面: window.location.href
+                })
+              }).catch(function () {});
+            } catch (err) {}
+          }
+        }
+
+        // 組裝一鍵預填 LINE 官方帳號訊息
+        const lineMsg =
+          "您好，我想免費評估諺居包租代管方案：\n" +
+          "姓名：" + name + "\n" +
+          "電話：" + phone + "\n" +
+          "位置：" + area + " " + address + "\n" +
+          "房型：" + propertyType + "\n" +
+          "方案：" + plan + "\n" +
+          "方便聯絡時段：" + contactTime;
+        const lineHref = CFG.lineOaMessageBase + encodeURIComponent(lineMsg);
+
+        // 原地無跳轉切換為特大字確認畫面
+        const card = form.closest(".funnel-form-card");
+        const successBox = card ? card.querySelector(".js-funnel-success") : null;
+        if (successBox) {
+          const setVal = function (sel, val) {
+            const el = successBox.querySelector(sel);
+            if (el) el.textContent = val;
+          };
+          setVal(".js-sum-name", name);
+          setVal(".js-sum-phone", phone);
+          setVal(".js-sum-location", area + "・" + address);
+          setVal(".js-sum-type", propertyType);
+          setVal(".js-sum-plan", plan);
+          setVal(".js-sum-time", contactTime);
+
+          const lineBtn = successBox.querySelector(".js-success-line");
+          if (lineBtn) lineBtn.setAttribute("href", lineHref);
+
+          form.style.display = "none";
+          const formHead = card.querySelector(".funnel-form-head");
+          if (formHead) formHead.style.display = "none";
+
+          successBox.classList.add("is-visible");
+          successBox.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    initMobileNav();
+    initAccordions();
+    initLeadFunnels();
+  });
+})();
