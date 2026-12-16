@@ -17,6 +17,15 @@
     window.YANGU_CONFIG || {}
   );
 
+  const SVG_MENU =
+    '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg><span>選單</span>';
+  const SVG_CLOSE =
+    '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>關閉</span>';
+  const SVG_PLUS =
+    '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>';
+  const SVG_MINUS =
+    '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg>';
+
   // 1. 手機導覽選單開關
   function initMobileNav() {
     const toggle = document.getElementById("navToggle");
@@ -25,11 +34,11 @@
     toggle.addEventListener("click", function () {
       const open = menu.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
-      toggle.textContent = open ? "✕ 關閉" : "☰ 選單";
+      toggle.innerHTML = open ? SVG_CLOSE : SVG_MENU;
     });
   }
 
-  // 2. FAQ 手風琴展開收合
+  // 2. 常見問題展開收合
   function initAccordions() {
     const items = document.querySelectorAll(".faq-item");
     items.forEach(function (item) {
@@ -39,7 +48,7 @@
       btn.addEventListener("click", function () {
         const isOpen = item.classList.toggle("is-open");
         btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
-        if (icon) icon.textContent = isOpen ? "－" : "＋";
+        if (icon) icon.innerHTML = isOpen ? SVG_MINUS : SVG_PLUS;
       });
     });
   }
@@ -48,7 +57,6 @@
   function initLeadFunnels() {
     const forms = document.querySelectorAll(".js-yangu-lead-form");
     forms.forEach(function (form) {
-      // 綁定大按鈕群組
       form.querySelectorAll(".js-choice-group").forEach(function (group) {
         const targetName = group.getAttribute("data-target");
         const hiddenInput = form.querySelector('input[name="' + targetName + '"]');
@@ -68,14 +76,12 @@
         });
       });
 
-      // 送出事件
       form.addEventListener("submit", function (e) {
         e.preventDefault();
 
         const errorBox = form.querySelector(".js-form-error");
         const honeypot = form.querySelector('input[name="website_url"]');
         if (honeypot && honeypot.value.trim() !== "") {
-          // 偵測到機器人填寫蜜罐，靜默略過
           return;
         }
 
@@ -123,7 +129,6 @@
           contactTime: contactTime
         };
 
-        // 雙重防漏接：若已設定 Google Apps Script Webhook 則非同步送出（不阻擋 UI）
         if (CFG.webhookUrl && CFG.webhookUrl.trim() !== "") {
           try {
             fetch(CFG.webhookUrl, {
@@ -132,11 +137,8 @@
               headers: { "Content-Type": "text/plain;charset=utf-8" },
               body: JSON.stringify(payload)
             }).catch(function () {});
-          } catch (err) {
-            // 容錯不卡住屋主送出體驗
-          }
+          } catch (err) {}
         } else if (CFG.backupFormSubmitEmail) {
-          // 備援背景通報（僅在 https 正式網域嘗試，本地預覽不發外部請求干擾）
           if (window.location.protocol === "https:") {
             try {
               fetch("https://formsubmit.co/ajax/" + encodeURIComponent(CFG.backupFormSubmitEmail), {
@@ -160,7 +162,6 @@
           }
         }
 
-        // 組裝一鍵預填 LINE 官方帳號訊息
         const lineMsg =
           "您好，我想免費評估諺居包租代管方案：\n" +
           "姓名：" + name + "\n" +
@@ -171,7 +172,6 @@
           "方便聯絡時段：" + contactTime;
         const lineHref = CFG.lineOaMessageBase + encodeURIComponent(lineMsg);
 
-        // 原地切換為送出確認畫面
         const card = form.closest(".funnel-form-card");
         const successBox = card ? card.querySelector(".js-funnel-success") : null;
         if (successBox) {

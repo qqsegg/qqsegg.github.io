@@ -1,446 +1,399 @@
 <!DOCTYPE html>
+
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>花蓮租金行情即時試算與房東工具箱｜504筆實價｜諺居包租代管</title>
-  <meta name="description" content="免費查詢花蓮市與吉安鄉 504 筆整層住家與透天別墅租金行情，並提供空置損失試算、租金投報率與老屋輕整理 CP 值健檢。">
-  <link rel="canonical" href="https://qqsegg.github.io/tools/">
-  <link rel="icon" type="image/png" href="/assets/favicon.png">
-  <link rel="apple-touch-icon" href="/assets/favicon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="諺居包租代管">
-  <meta property="og:title" content="花蓮租金行情即時試算與房東工具箱｜504筆實價｜諺居包租代管">
-  <meta property="og:description" content="免費查詢花蓮市與吉安鄉 504 筆整層住家與透天別墅租金行情，並提供空置損失試算、租金投報率與老屋輕整理 CP 值健檢。">
-  <meta property="og:url" content="https://qqsegg.github.io/tools/">
-  <meta property="og:image" content="https://qqsegg.github.io/assets/logo.jpg">
-  <link rel="stylesheet" href="/assets/style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "諺居租賃住宅包租代管有限公司", "alternateName": "諺居包租代管", "url": "https://qqsegg.github.io/", "logo": "https://qqsegg.github.io/assets/logo.jpg", "image": "https://qqsegg.github.io/assets/logo.jpg", "telephone": "+886-3-8058989", "taxID": "00170887", "description": "專營花蓮市與吉安鄉整層住家與透天別墅之包租與代管服務，協助在地與外縣市房東省心穩定收租。", "address": {"@type": "PostalAddress", "streetAddress": "富陽路46號1樓", "addressLocality": "花蓮市", "addressRegion": "花蓮縣", "postalCode": "970", "addressCountry": "TW"}, "areaServed": [{"@type": "City", "name": "花蓮市"}, {"@type": "AdministrativeArea", "name": "吉安鄉"}], "sameAs": ["https://line.me/R/ti/p/@yangu"]}</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>花蓮租金行情即時試算與房東工具箱｜504筆實價｜諺居包租代管</title>
+<meta content="免費查詢花蓮市與吉安鄉 504 筆整層住家與透天別墅租金行情，並提供空置損失試算、租金投報率與老屋輕整理 CP 值健檢。" name="description"/>
+<link href="https://qqsegg.github.io/tools/" rel="canonical"/>
+<link href="/assets/favicon.png" rel="icon" type="image/png"/>
+<link href="/assets/favicon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="諺居包租代管" property="og:site_name"/>
+<meta content="花蓮租金行情即時試算與房東工具箱｜504筆實價｜諺居包租代管" property="og:title"/>
+<meta content="免費查詢花蓮市與吉安鄉 504 筆整層住家與透天別墅租金行情，並提供空置損失試算、租金投報率與老屋輕整理 CP 值健檢。" property="og:description"/>
+<meta content="https://qqsegg.github.io/tools/" property="og:url"/>
+<meta content="https://qqsegg.github.io/assets/logo.jpg" property="og:image"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&amp;family=Noto+Serif+TC:wght@600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/style.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "諺居租賃住宅包租代管有限公司", "alternateName": "諺居包租代管", "url": "https://qqsegg.github.io/", "logo": "https://qqsegg.github.io/assets/logo.jpg", "image": "https://qqsegg.github.io/assets/logo.jpg", "telephone": "+886-3-8058989", "taxID": "00170887", "description": "專營花蓮市與吉安鄉整層住家與透天別墅之包租與代管服務，協助在地與外縣市房東省心穩定收租。", "address": {"@type": "PostalAddress", "streetAddress": "富陽路46號1樓", "addressLocality": "花蓮市", "addressRegion": "花蓮縣", "postalCode": "970", "addressCountry": "TW"}, "areaServed": [{"@type": "City", "name": "花蓮市"}, {"@type": "AdministrativeArea", "name": "吉安鄉"}], "sameAs": ["https://line.me/R/ti/p/@yangu"]}</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="/">
-        <img class="brand-logo" src="/assets/logo.jpg" alt="諺居包租代管商標" width="52" height="52">
-        <span class="brand-text">
-          <span class="brand-name">諺居包租代管</span>
-          <span class="brand-sub">專營花蓮市與吉安鄉</span>
-        </span>
-      </a>
-      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMobile">☰ 選單</button>
-      <nav class="nav-desktop" aria-label="主導覽列">
-        <a href="/">首頁</a><a href="/baozu/">包租方案</a><a href="/daiguan/">代管方案</a><a href="/area/">服務區域</a><a href="/tools/" class="active">租金試算</a><a href="/blog/">房東知識</a><a href="/faq/">常見問題</a><a href="/about/">關於諺居</a><a href="/contact/">聯絡我們</a><a href="https://line.me/R/ti/p/@yangu" class="nav-cta" target="_blank" rel="noopener">LINE 免費評估</a>
-      </nav>
-    </div>
-    <nav class="nav-mobile" id="navMobile" aria-label="手機主選單">
-      <ul class="nav-mobile-list">
-        <li><a href="/"><span>首頁</span><span>›</span></a></li><li><a href="/baozu/"><span>包租方案</span><span>›</span></a></li><li><a href="/daiguan/"><span>代管方案</span><span>›</span></a></li><li><a href="/area/"><span>服務區域</span><span>›</span></a></li><li><a href="/tools/" class="active"><span>租金試算</span><span>›</span></a></li><li><a href="/blog/"><span>房東知識</span><span>›</span></a></li><li><a href="/faq/"><span>常見問題</span><span>›</span></a></li><li><a href="/about/"><span>關於諺居</span><span>›</span></a></li><li><a href="/contact/"><span>聯絡我們</span><span>›</span></a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand-link" href="/">
+<img alt="諺居包租代管商標" class="brand-logo" height="40" src="/assets/logo.jpg" width="40"/>
+<span class="brand-text">
+<span class="brand-name">諺居包租代管</span>
+<span class="brand-license">(113)花租登字第0022號</span>
+</span>
+</a>
+<button aria-controls="navMobile" aria-expanded="false" class="nav-toggle" id="navToggle" type="button"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg><span>選單</span></button>
+<nav aria-label="主導覽列" class="nav-desktop">
+<a href="/">首頁</a><a href="/baozu/">包租方案</a><a href="/daiguan/">代管方案</a><a href="/area/">服務區域</a><a class="active" href="/tools/">租金試算</a><a href="/blog/">房東知識</a><a href="/faq/">常見問題</a><a href="/about/">關於諺居</a><a href="/contact/">聯絡我們</a><a class="nav-cta" href="https://line.me/R/ti/p/@yangu" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>LINE 免費評估</span></a>
+</nav>
+</div>
+<nav aria-label="手機主選單" class="nav-mobile" id="navMobile">
+<ul class="nav-mobile-list">
+<li><a href="/"><span>首頁</span><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a></li><li><a href="/baozu/"><span>包租方案</span><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a></li><li><a href="/daiguan/"><span>代管方案</span><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a></li><li><a href="/area/"><span>服務區域</span><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a></li><li><a class="active" href="/tools/"><span>租金試算</span><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a></li><li><a href="/blog/"><span>房東知識</span><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a></li><li><a href="/faq/"><span>常見問題</span><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a></li><li><a href="/about/"><span>關於諺居</span><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a></li><li><a href="/contact/"><span>聯絡我們</span><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></a></li>
+</ul>
+</nav>
+</header>
+<main>
 <section class="hero">
-  <div class="container">
-    <nav class="breadcrumb" aria-label="麵包屑導覽"><a href="/">首頁</a> <span>›</span> <span>房東試算工具</span></nav>
-    <span class="hero-badge">內建 504 筆花蓮市・吉安鄉實價數據</span>
-    <h1>花蓮房東免費試算工具箱</h1>
-    <p class="hero-lead">專為花蓮市與吉安鄉「整層住家」與「透天別墅」屋主設計。四大實用工具一頁切換，免註冊立即試算！</p>
-  </div>
+<div class="container">
+<nav aria-label="麵包屑導覽" class="breadcrumb"><a href="/">首頁</a><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg><span>房東試算工具</span></nav>
+<div class="hero-headline-full">
+<div class="hero-kicker">內建 <span class="num">504</span> 筆花蓮市・吉安鄉實價數據</div>
+<h1>花蓮房東免費試算工具箱</h1>
+</div>
+<p class="hero-lead">專為花蓮市與吉安鄉「整層住家」與「透天別墅」屋主設計。四大實用工具一頁切換，免註冊立即試算！</p>
+</div>
 </section>
-
 <section class="section">
-  <div class="container">
-    <div class="tool-tabs" role="tablist" aria-label="房東試算工具切換">
-      <button type="button" class="tool-tab-btn active" data-tab="panel-rent" id="calc-rent">1. 租金行情試算</button>
-      <button type="button" class="tool-tab-btn" data-tab="panel-vacancy" id="calc-vacancy">2. 空置損失計算</button>
-      <button type="button" class="tool-tab-btn" data-tab="panel-roi" id="calc-roi">3. 租金投報率</button>
-      <button type="button" class="tool-tab-btn" data-tab="panel-rehab" id="calc-rehab">4. 老屋整理健檢</button>
-    </div>
-
-    <!-- ==================== 工具 1：花蓮 504 筆租金行情試算 ==================== -->
-    <div class="tool-panel active" id="panel-rent">
-      <div class="card card-gold-top">
-        <h2 class="section-title" style="margin-bottom:8px;">工具 1｜花蓮市・吉安鄉租金行情即時試算</h2>
-        <p style="margin-bottom:20px;color:#374151;">依據花蓮市與吉安鄉 504 筆 2–4 房整層住家與透天別墅真實成交紀錄即時估算。</p>
-
-        <div class="form-field">
-          <span class="form-label">1. 物件所在區域（僅服務花蓮市與吉安鄉）</span>
-          <div class="choice-grid-2" id="rentAreaGroup">
-            <button type="button" class="choice-btn active" data-val="花蓮市">花蓮市</button>
-            <button type="button" class="choice-btn" data-val="吉安鄉">吉安鄉</button>
-          </div>
-        </div>
-
-        <div class="form-field">
-          <span class="form-label">2. 物件房型</span>
-          <div class="choice-grid-2" id="rentTypeGroup">
-            <button type="button" class="choice-btn active" data-val="整層住家">整層住家</button>
-            <button type="button" class="choice-btn" data-val="透天別墅">透天別墅</button>
-          </div>
-        </div>
-
-        <div class="form-field">
-          <span class="form-label">3. 房數格局</span>
-          <div class="choice-grid-3" id="rentRoomGroup">
-            <button type="button" class="choice-btn" data-val="2">2 房</button>
-            <button type="button" class="choice-btn active" data-val="3">3 房</button>
-            <button type="button" class="choice-btn" data-val="4">4 房</button>
-          </div>
-        </div>
-
-        <div class="form-field">
-          <span class="form-label">4. 屋況與配備條件</span>
-          <div class="choice-grid-auto" id="rentCondGroup">
-            <button type="button" class="choice-btn" data-val="0.90">空屋／需輕整理</button>
-            <button type="button" class="choice-btn active" data-val="1.00">基本家具家電</button>
-            <button type="button" class="choice-btn" data-val="1.12">屋況佳／拎包入住</button>
-          </div>
-        </div>
-
-        <div class="form-field">
-          <span class="form-label">5. 加分配備（可複選）</span>
-          <div class="choice-grid-auto" id="rentBonusGroup">
-            <button type="button" class="choice-btn" data-bonus="1500">＋ 附平面／專屬車位</button>
-            <button type="button" class="choice-btn" data-bonus="1000">＋ 有電梯／免爬樓梯</button>
-            <button type="button" class="choice-btn" data-bonus="1000">＋ 變頻冷氣／台水台電</button>
-          </div>
-        </div>
-
-        <div class="result-panel">
-          <div class="result-label" id="rentResultTitle">花蓮市・整層住家・3房 參考月租</div>
-          <div style="display:inline-block;background:rgba(247,181,0,0.22);border:1.5px solid #F7B500;color:#FFDF73;font-size:16px;font-weight:800;padding:4px 12px;border-radius:999px;margin-bottom:10px;" id="rentSampleBadge">依據真實成交樣本</div>
-          <div class="result-big" id="rentRangeVal">$14,000 ～ $17,000 <span style="font-size:20px;color:#FFFFFF;">元／月</span></div>
-          <div class="tier-stack">
-            <div class="tier-card">
-              <span class="tier-card-title">快租保守價（去化快）</span>
-              <span class="tier-card-val" id="rentP25">$14,000</span>
-            </div>
-            <div class="tier-card mid">
-              <span class="tier-card-title">市場主力價（最易成交）</span>
-              <span class="tier-card-val" id="rentP50">$15,000</span>
-            </div>
-            <div class="tier-card">
-              <span class="tier-card-title">優質高標價（屋況佳挑戰）</span>
-              <span class="tier-card-val" id="rentP75">$17,000</span>
-            </div>
-          </div>
-        </div>
-
-        <div style="display:grid;gap:12px;">
-          <a class="btn btn-line" id="rentLineBtn" href="https://line.me/R/ti/p/@yangu" target="_blank" rel="noopener">💬 傳此條件給 LINE @yangu 免費路段精算</a>
-          <a class="btn btn-gold" href="#lead-funnel">📋 填寫下方表單預約免費到府估租</a>
-        </div>
-      </div>
-
-      <div class="card" style="margin-top:20px;">
-        <h3 style="margin-bottom:8px;">📍 花蓮市・吉安鄉熱門路段實價速查（點擊路段可自動帶入）</h3>
-        <p style="font-size:18px;color:#4B5563;margin-bottom:12px;">輸入路名或區域（例如：林森、德安、中美、北昌、昌隆、自強、國盛）：</p>
-        <input type="text" class="form-input" id="roadSearchInput" placeholder="輸入路名關鍵字搜尋...">
-        <div class="road-grid" id="roadListBox"></div>
-      </div>
-    </div>
-
-    <!-- ==================== 工具 2：空置成本試算 ==================== -->
-    <div class="tool-panel" id="panel-vacancy">
-      <div class="card card-gold-top">
-        <h2 class="section-title" style="margin-bottom:8px;">工具 2｜花蓮空屋空置損失計算機</h2>
-        <p style="margin-bottom:20px;color:#374151;">房子多空 1 個月，往往比貼近行情微調租金少賺更多。拉動滑桿馬上算出真實年收差距。</p>
-
-        <div class="form-field">
-          <label class="form-label" for="vacRentSlider">1. 目前期望月租：<span id="vacRentText" style="color:#9A6700;">$18,000 元／月</span></label>
-          <input type="range" class="range-slider" id="vacRentSlider" min="10000" max="45000" step="500" value="18000">
-        </div>
-
-        <div class="form-field">
-          <label class="form-label" for="vacMonthSlider">2. 已空置或預計多撐月數：<span id="vacMonthText" style="color:#C81E1E;">3 個月</span></label>
-          <input type="range" class="range-slider" id="vacMonthSlider" min="1" max="10" step="1" value="3">
-        </div>
-
-        <div class="form-field">
-          <label class="form-label" for="vacAdjSlider">3. 若貼近行情微調月租加速滿租：<span id="vacAdjText" style="color:#146C43;">微調 $1,500 元／月</span></label>
-          <input type="range" class="range-slider" id="vacAdjSlider" min="500" max="4000" step="500" value="1500">
-        </div>
-
-        <div class="grid-2" style="margin:18px 0;">
-          <div class="card" style="background:#FEF2F2;border-color:#F5B7B1;">
-            <span class="card-badge" style="background:#C81E1E;color:#FFFFFF;">堅持高價多空著等</span>
-            <p style="font-size:18px;margin-bottom:4px;">12 個月實際年收</p>
-            <div style="font-size:32px;font-weight:900;color:#C81E1E;" id="vacHoldAnnual">$162,000 元</div>
-            <p style="font-size:17px;margin-top:8px;" id="vacHoldSub">空置 3 個月直接少收 $54,000 元，還不含管理費與空屋水電基本費。</p>
-          </div>
-          <div class="card" style="background:#ECFDF5;border-color:#A7F3D0;">
-            <span class="card-badge" style="background:#146C43;color:#FFFFFF;">貼近行情快速滿租</span>
-            <p style="font-size:18px;margin-bottom:4px;">12 個月實際年收</p>
-            <div style="font-size:32px;font-weight:900;color:#146C43;" id="vacFastAnnual">$198,000 元</div>
-            <p style="font-size:17px;margin-top:8px;" id="vacFastSub">以 $16,500 元／月順利收滿 12 個月，現金流穩定入袋。</p>
-          </div>
-        </div>
-
-        <div class="result-panel">
-          <div class="result-label">兩者真實年收差距</div>
-          <div class="result-big" id="vacDiffBig">多賺 $36,000 元／年</div>
-          <p style="font-size:19px;color:#E5EDF6;" id="vacDiffTip">房子空著最傷！交由諺居依花蓮市與吉安鄉實價協助定價與快速招租，把空置損失變回實際收入。</p>
-        </div>
-
-        <a class="btn btn-line" id="vacLineBtn" href="https://line.me/R/ti/p/@yangu" target="_blank" rel="noopener">💬 請 LINE @yangu 協助評估快速滿租方案</a>
-      </div>
-    </div>
-
-    <!-- ==================== 工具 3：租金投報率試算 ==================== -->
-    <div class="tool-panel" id="panel-roi">
-      <div class="card card-gold-top">
-        <h2 class="section-title" style="margin-bottom:8px;">工具 3｜花蓮長租租金投報率試算</h2>
-        <p style="margin-bottom:20px;color:#374151;">快速掌握整層住家或透天別墅的年化毛投報率與扣除年度持有稅費後之實質年收參考。</p>
-
-        <div class="form-field">
-          <label class="form-label" for="roiPriceInput">1. 房屋購屋成本或目前估計市值（萬元）</label>
-          <input type="number" class="form-input" id="roiPriceInput" min="100" max="10000" step="10" value="850" inputmode="numeric">
-        </div>
-
-        <div class="form-field">
-          <label class="form-label" for="roiRentInput">2. 預估月租金（元／月）</label>
-          <input type="number" class="form-input" id="roiRentInput" min="5000" max="100000" step="500" value="18000" inputmode="numeric">
-        </div>
-
-        <div class="form-field">
-          <label class="form-label" for="roiCostInput">3. 年度持有稅費與基本保養預估（元／年，含房屋稅、地價稅、火險等）</label>
-          <input type="number" class="form-input" id="roiCostInput" min="0" max="300000" step="1000" value="18000" inputmode="numeric">
-        </div>
-
-        <div class="result-panel">
-          <div class="result-label">試算結果（滿租 12 個月估算）</div>
-          <div class="tier-stack">
-            <div class="tier-card">
-              <span class="tier-card-title">預估年租金總收</span>
-              <span class="tier-card-val" id="roiGrossAnnual">$216,000</span>
-            </div>
-            <div class="tier-card mid">
-              <span class="tier-card-title">年化毛投報率</span>
-              <span class="tier-card-val" id="roiGrossRate">2.54%</span>
-            </div>
-            <div class="tier-card">
-              <span class="tier-card-title">扣稅費後淨年收</span>
-              <span class="tier-card-val" id="roiNetAnnual">$198,000</span>
-            </div>
-          </div>
-          <p style="font-size:18px;color:#E5EDF6;margin-top:14px;">※ 若想了解包租或代管實際可帶來的穩定年收效益，一律依屋況與方案透過官方 LINE @yangu 或專線 03-8058989 一對一免費評估。</p>
-        </div>
-
-        <a class="btn btn-line" id="roiLineBtn" href="https://line.me/R/ti/p/@yangu" target="_blank" rel="noopener">💬 傳試算數字給 LINE @yangu 索取專屬方案評估</a>
-      </div>
-    </div>
-
-    <!-- ==================== 工具 4：老屋輕整理 CP 值健檢 ==================== -->
-    <div class="tool-panel" id="panel-rehab">
-      <div class="card card-gold-top">
-        <h2 class="section-title" style="margin-bottom:8px;">工具 4｜花蓮老屋輕整理 CP 值健檢</h2>
-        <p style="margin-bottom:18px;color:#374151;">老屋出租不必花大錢翻修！勾選您房子目前的狀況，立即排出「花最少錢、最能加速出租」的優先順序。</p>
-
-        <div class="form-field">
-          <span class="form-label">物件區域</span>
-          <div class="choice-grid-2" id="rehabAreaGroup">
-            <button type="button" class="choice-btn active" data-val="花蓮市">花蓮市</button>
-            <button type="button" class="choice-btn" data-val="吉安鄉">吉安鄉</button>
-          </div>
-        </div>
-
-        <div id="rehabCheckList" style="display:grid;gap:12px;margin-bottom:20px;"></div>
-
-        <div class="result-panel">
-          <div class="result-label">您的輕整理加速出租效益評估</div>
-          <div class="result-big" id="rehabHeadline">請勾選上方目前屋況</div>
-          <p style="font-size:19px;color:#E5EDF6;" id="rehabSummary">勾選 1 項以上，立即排出優先順序，避免把預算花在租客不在意的地方。</p>
-        </div>
-
-        <div id="rehabPriorityBox" style="display:grid;gap:12px;margin-bottom:18px;"></div>
-
-        <a class="btn btn-line" id="rehabLineBtn" href="https://line.me/R/ti/p/@yangu" target="_blank" rel="noopener">💬 拍屋況照傳給 LINE @yangu 免費評估怎麼省錢整理</a>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div aria-label="房東試算工具切換" class="tool-tabs" role="tablist">
+<button class="tool-tab-btn active" data-tab="panel-rent" id="calc-rent" type="button"><span class="num">1</span>. 租金行情試算</button>
+<button class="tool-tab-btn" data-tab="panel-vacancy" id="calc-vacancy" type="button"><span class="num">2</span>. 空置損失計算</button>
+<button class="tool-tab-btn" data-tab="panel-roi" id="calc-roi" type="button"><span class="num">3</span>. 租金投報率</button>
+<button class="tool-tab-btn" data-tab="panel-rehab" id="calc-rehab" type="button"><span class="num">4</span>. 老屋整理健檢</button>
+</div>
+<div class="tool-panel active" id="panel-rent">
+<div class="card">
+<h2 class="section-title" style="margin-bottom:8px;">工具 <span class="num">1</span>｜花蓮市・吉安鄉租金行情即時試算</h2>
+<p style="margin-bottom:22px;color:var(--ink-muted);">依據花蓮市與吉安鄉 <span class="num num-amber">504</span> 筆 <span class="num">2–4</span> 房整層住家與透天別墅真實成交紀錄即時估算。</p>
+<div class="form-field">
+<span class="form-label"><span class="num">1</span>. 物件所在區域（僅服務花蓮市與吉安鄉）</span>
+<div class="choice-grid-2" id="rentAreaGroup">
+<button class="choice-btn active" data-val="花蓮市" type="button">花蓮市</button>
+<button class="choice-btn" data-val="吉安鄉" type="button">吉安鄉</button>
+</div>
+</div>
+<div class="form-field">
+<span class="form-label"><span class="num">2</span>. 物件房型</span>
+<div class="choice-grid-2" id="rentTypeGroup">
+<button class="choice-btn active" data-val="整層住家" type="button">整層住家</button>
+<button class="choice-btn" data-val="透天別墅" type="button">透天別墅</button>
+</div>
+</div>
+<div class="form-field">
+<span class="form-label"><span class="num">3</span>. 房數格局</span>
+<div class="choice-grid-3" id="rentRoomGroup">
+<button class="choice-btn" data-val="2" type="button"><span class="num">2</span> 房</button>
+<button class="choice-btn active" data-val="3" type="button"><span class="num">3</span> 房</button>
+<button class="choice-btn" data-val="4" type="button"><span class="num">4</span> 房</button>
+</div>
+</div>
+<div class="form-field">
+<span class="form-label"><span class="num">4</span>. 屋況與配備條件</span>
+<div class="choice-grid-auto" id="rentCondGroup">
+<button class="choice-btn" data-val="0.90" type="button">空屋／需輕整理</button>
+<button class="choice-btn active" data-val="1.00" type="button">基本家具家電</button>
+<button class="choice-btn" data-val="1.12" type="button">屋況佳／拎包入住</button>
+</div>
+</div>
+<div class="form-field">
+<span class="form-label"><span class="num">5</span>. 加分配備（可複選）</span>
+<div class="choice-grid-auto" id="rentBonusGroup">
+<button class="choice-btn" data-bonus="1500" type="button">＋ 附平面／專屬車位</button>
+<button class="choice-btn" data-bonus="1000" type="button">＋ 有電梯／免爬樓梯</button>
+<button class="choice-btn" data-bonus="1000" type="button">＋ 變頻冷氣／台水台電</button>
+</div>
+</div>
+<div class="result-panel">
+<div class="result-label" id="rentResultTitle">花蓮市・整層住家・<span class="num">3</span>房 參考月租</div>
+<div class="result-sample-badge" id="rentSampleBadge">依據真實成交樣本</div>
+<div class="result-big" id="rentRangeVal">$14,000 ～ $17,000 <span class="result-big-unit">元／月</span></div>
+<div class="tier-stack">
+<div class="tier-card">
+<span class="tier-card-title">快租保守價（去化快）</span>
+<span class="tier-card-val" id="rentP25">$14,000</span>
+</div>
+<div class="tier-card mid">
+<span class="tier-card-title">市場主力價（最易成交）</span>
+<span class="tier-card-val" id="rentP50">$15,000</span>
+</div>
+<div class="tier-card">
+<span class="tier-card-title">優質高標價（屋況佳挑戰）</span>
+<span class="tier-card-val" id="rentP75">$17,000</span>
+</div>
+</div>
+</div>
+<div class="funnel-top-btns">
+<a class="btn btn-primary" href="#lead-funnel"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><rect height="4" rx="1" ry="1" width="8" x="8" y="2"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="m9 14 2 2 4-4"></path></svg><span>填寫下方表單預約免費到府估租</span></a>
+<a class="btn btn-line" href="https://line.me/R/ti/p/@yangu" id="rentLineBtn" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>傳此條件給 LINE @yangu 精算</span></a>
+</div>
+</div>
+<div class="card" style="margin-top:20px;">
+<h3 class="heading-ico" style="margin-bottom:8px;"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg><span>花蓮市・吉安鄉熱門路段實價速查（點擊路段可自動帶入）</span></h3>
+<p style="font-size:17px;color:var(--ink-muted);margin-bottom:12px;">輸入路名或區域（例如：林森、德安、中美、北昌、昌隆、富陽、國盛）：</p>
+<input class="form-input" id="roadSearchInput" placeholder="輸入路名關鍵字搜尋..." type="text"/>
+<div class="road-grid" id="roadListBox"></div>
+</div>
+</div>
+<div class="tool-panel" id="panel-vacancy">
+<div class="card">
+<h2 class="section-title" style="margin-bottom:8px;">工具 <span class="num">2</span>｜花蓮空屋空置損失計算機</h2>
+<p style="margin-bottom:22px;color:var(--ink-muted);">房子多空 <span class="num">1</span> 個月，往往比貼近行情微調租金少賺更多。拉動滑桿馬上算出真實年收差距。</p>
+<div class="form-field">
+<label class="form-label" for="vacRentSlider"><span class="num">1</span>. 目前期望月租：<span class="num num-amber" id="vacRentText">$18,000 元／月</span></label>
+<input class="range-slider" id="vacRentSlider" max="45000" min="10000" step="500" type="range" value="18000"/>
+</div>
+<div class="form-field">
+<label class="form-label" for="vacMonthSlider"><span class="num">2</span>. 已空置或預計多撐月數：<span class="num" id="vacMonthText">3 個月</span></label>
+<input class="range-slider" id="vacMonthSlider" max="10" min="1" step="1" type="range" value="3"/>
+</div>
+<div class="form-field">
+<label class="form-label" for="vacAdjSlider"><span class="num">3</span>. 若貼近行情微調月租加速滿租：<span class="num num-amber" id="vacAdjText">微調 $1,500 元／月</span></label>
+<input class="range-slider" id="vacAdjSlider" max="4000" min="500" step="500" type="range" value="1500"/>
+</div>
+<div class="vac-compare">
+<div class="vac-col vac-col-hold">
+<span class="vac-badge vac-badge-hold">堅持高價多空著等</span>
+<p style="font-size:16px;margin-bottom:4px;color:var(--ink-muted);"><span class="num">12</span> 個月實際年收</p>
+<div class="vac-big-num" id="vacHoldAnnual">$162,000 元</div>
+<p id="vacHoldSub" style="font-size:16px;margin:0;">空置 <span class="num">3</span> 個月直接少收 <span class="num">$54,000</span> 元，還不含管理費與空屋水電基本費。</p>
+</div>
+<div class="vac-col vac-col-fast">
+<span class="vac-badge vac-badge-fast">貼近行情快速滿租</span>
+<p style="font-size:16px;margin-bottom:4px;color:var(--ink-muted);"><span class="num">12</span> 個月實際年收</p>
+<div class="vac-big-num" id="vacFastAnnual">$198,000 元</div>
+<p id="vacFastSub" style="font-size:16px;margin:0;">以 <span class="num">$16,500</span> 元／月順利收滿 <span class="num">12</span> 個月，現金流穩定入袋。</p>
+</div>
+</div>
+<div class="result-panel">
+<div class="result-label">兩者真實年收差距</div>
+<div class="result-big" id="vacDiffBig">多賺 $36,000 元／年</div>
+<p class="result-note" id="vacDiffTip">房子空著最傷！交由諺居依花蓮市與吉安鄉實價協助定價與快速招租，把空置損失變回實際收入。</p>
+</div>
+<a class="btn btn-line" href="https://line.me/R/ti/p/@yangu" id="vacLineBtn" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>請 LINE @yangu 協助評估快速滿租方案</span></a>
+</div>
+</div>
+<div class="tool-panel" id="panel-roi">
+<div class="card">
+<h2 class="section-title" style="margin-bottom:8px;">工具 <span class="num">3</span>｜花蓮長租租金投報率試算</h2>
+<p style="margin-bottom:22px;color:var(--ink-muted);">快速掌握整層住家或透天別墅的年化毛投報率與扣除年度持有稅費後之實質年收參考。</p>
+<div class="form-field">
+<label class="form-label" for="roiPriceInput"><span class="num">1</span>. 房屋購屋成本或目前估計市值（萬元）</label>
+<input class="form-input" id="roiPriceInput" inputmode="numeric" max="10000" min="100" step="10" type="number" value="850"/>
+</div>
+<div class="form-field">
+<label class="form-label" for="roiRentInput"><span class="num">2</span>. 預估月租金（元／月）</label>
+<input class="form-input" id="roiRentInput" inputmode="numeric" max="100000" min="5000" step="500" type="number" value="18000"/>
+</div>
+<div class="form-field">
+<label class="form-label" for="roiCostInput"><span class="num">3</span>. 年度持有稅費與基本保養預估（元／年，含房屋稅、地價稅、火險等）</label>
+<input class="form-input" id="roiCostInput" inputmode="numeric" max="300000" min="0" step="1000" type="number" value="18000"/>
+</div>
+<div class="result-panel">
+<div class="result-label">試算結果（滿租 <span class="num">12</span> 個月估算）</div>
+<div class="tier-stack">
+<div class="tier-card">
+<span class="tier-card-title">預估年租金總收</span>
+<span class="tier-card-val" id="roiGrossAnnual">$216,000</span>
+</div>
+<div class="tier-card mid">
+<span class="tier-card-title">年化毛投報率</span>
+<span class="tier-card-val" id="roiGrossRate">2.54%</span>
+</div>
+<div class="tier-card">
+<span class="tier-card-title">扣稅費後淨年收</span>
+<span class="tier-card-val" id="roiNetAnnual">$198,000</span>
+</div>
+</div>
+<p class="result-note">若想了解包租或代管實際可帶來的穩定年收效益，一律依屋況與方案透過官方 LINE @yangu 或專線 <span class="num num-amber">03-8058989</span> 一對一免費評估。</p>
+</div>
+<a class="btn btn-line" href="https://line.me/R/ti/p/@yangu" id="roiLineBtn" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>傳試算數字給 LINE @yangu 索取專屬方案評估</span></a>
+</div>
+</div>
+<div class="tool-panel" id="panel-rehab">
+<div class="card">
+<h2 class="section-title" style="margin-bottom:8px;">工具 <span class="num">4</span>｜花蓮老屋輕整理 CP 值健檢</h2>
+<p style="margin-bottom:18px;color:var(--ink-muted);">老屋出租不必花大錢翻修！勾選您房子目前的狀況，立即排出「花最少錢、最能加速出租」的優先順序。</p>
+<div class="form-field">
+<span class="form-label">物件區域</span>
+<div class="choice-grid-2" id="rehabAreaGroup">
+<button class="choice-btn active" data-val="花蓮市" type="button">花蓮市</button>
+<button class="choice-btn" data-val="吉安鄉" type="button">吉安鄉</button>
+</div>
+</div>
+<div id="rehabCheckList" style="display:grid;gap:12px;margin-bottom:20px;"></div>
+<div class="result-panel">
+<div class="result-label">您的輕整理加速出租效益評估</div>
+<div class="result-big" id="rehabHeadline">請勾選上方目前屋況</div>
+<p class="result-note" id="rehabSummary">勾選 <span class="num">1</span> 項以上，立即排出優先順序，避免把預算花在租客不在意的地方。</p>
+</div>
+<div id="rehabPriorityBox" style="display:grid;gap:12px;margin-bottom:18px;"></div>
+<a class="btn btn-line" href="https://line.me/R/ti/p/@yangu" id="rehabLineBtn" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>拍屋況照傳給 LINE @yangu 免費評估怎麼省錢整理</span></a>
+</div>
+</div>
+</div>
 </section>
-
-    
-<section class="funnel-section" id="lead-funnel" aria-label="屋主免費評估申請">
-  <div class="container">
-    <div class="funnel-top-card">
-      <h2>想輕鬆當花蓮房東？一通電話或一則 LINE 開始</h2>
-      <p>專營花蓮市與吉安鄉・整層住家與透天別墅。依屋況與方案透過官方 LINE @yangu 或專線 03-8058989 一對一免費評估。</p>
-      <div class="funnel-top-btns">
-        <a class="btn btn-line" href="https://line.me/R/ti/p/@yangu" target="_blank" rel="noopener">💬 LINE 免費諮詢（@yangu）</a>
-        <a class="btn btn-gold" href="tel:038058989">📞 直撥專線 03-8058989</a>
-      </div>
-    </div>
-
-    <div class="funnel-form-card">
-      <div class="funnel-form-head">
-        <h3>免費評估花蓮市・吉安鄉包租代管方案</h3>
-        <p>只需 30 秒填寫，免出門、免壓力，由花蓮在地專人為您檢視租金行情與合適方案。</p>
-      </div>
-
-      <form class="js-yangu-lead-form" novalidate>
-        <div class="form-error js-form-error" role="alert"></div>
-
-        <div class="honeypot-wrap" aria-hidden="true">
-          <label for="website_url">請留白</label>
-          <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
-        </div>
-
-        <div class="form-field">
-          <label class="form-label" for="yanguFullName">1. 您的全名<span class="req-star">*</span></label>
-          <input class="form-input" id="yanguFullName" name="fullName" type="text" required placeholder="請輸入您的全名（例如：林先生 / 陳小姐）" autocomplete="name">
-        </div>
-
-        <div class="form-field">
-          <label class="form-label" for="yanguPhone">2. 聯絡電話<span class="req-star">*</span></label>
-          <input class="form-input" id="yanguPhone" name="phone" type="tel" inputmode="tel" required placeholder="請輸入手機或市話（例如：0912-345-678）" autocomplete="tel">
-        </div>
-
-        <div class="form-field">
-          <span class="form-label">3. 房屋位置（專營花蓮市與吉安鄉）<span class="req-star">*</span></span>
-          <input type="hidden" name="area" value="花蓮市">
-          <div class="choice-grid-2 js-choice-group" data-target="area" role="group" aria-label="房屋所在區域">
-            <button type="button" class="choice-btn active" data-value="花蓮市" aria-pressed="true">花蓮市</button>
-            <button type="button" class="choice-btn " data-value="吉安鄉" aria-pressed="false">吉安鄉</button>
-          </div>
-          <label class="sr-only" for="yanguAddress">路段或大約地址</label>
-          <input class="form-input" style="margin-top:12px;" id="yanguAddress" name="address" type="text" required placeholder="請填寫路段或大約地址（例如：林森路附近、北昌一街）">
-        </div>
-
-        <div class="form-field">
-          <span class="form-label">4. 房型需求<span class="req-star">*</span></span>
-          <input type="hidden" name="propertyType" value="整層住家">
-          <div class="choice-grid-2 js-choice-group" data-target="propertyType" role="group" aria-label="房型需求">
-            <button type="button" class="choice-btn active" data-value="整層住家" aria-pressed="true">整層住家</button>
-            <button type="button" class="choice-btn" data-value="透天別墅" aria-pressed="false">透天別墅</button>
-          </div>
-        </div>
-
-        <div class="form-field">
-          <span class="form-label">5. 想了解方案<span class="opt-tag">（選填）</span></span>
-          <input type="hidden" name="plan" value="請專人建議">
-          <div class="choice-grid-3 js-choice-group" data-target="plan" role="group" aria-label="想了解方案">
-            <button type="button" class="choice-btn " data-value="包租" aria-pressed="false">包租</button>
-            <button type="button" class="choice-btn " data-value="代管" aria-pressed="false">代管</button>
-            <button type="button" class="choice-btn active" data-value="請專人建議" aria-pressed="true">請專人建議</button>
-          </div>
-        </div>
-
-        <div class="form-field">
-          <span class="form-label">6. 方便聯絡時段<span class="opt-tag">（選填）</span></span>
-          <input type="hidden" name="contactTime" value="皆可">
-          <div class="choice-grid-2 js-choice-group" data-target="contactTime" role="group" aria-label="方便聯絡時段">
-            <button type="button" class="choice-btn" data-value="上午" aria-pressed="false">上午</button>
-            <button type="button" class="choice-btn" data-value="下午" aria-pressed="false">下午</button>
-            <button type="button" class="choice-btn" data-value="晚上" aria-pressed="false">晚上</button>
-            <button type="button" class="choice-btn active" data-value="皆可" aria-pressed="true">皆可</button>
-          </div>
-        </div>
-
-        <button type="submit" class="funnel-submit-btn">送出免費評估申請</button>
-        <p class="funnel-privacy-note">您的資料僅供諺居專人聯繫評估使用，絕不外流。詳見 <a href="/privacy/">隱私權政策</a>。</p>
-      </form>
-
-      <div class="funnel-success js-funnel-success" role="status" aria-live="polite">
-        <div class="success-banner">
-          <h3>✔ 已收到您的免費評估資料！</h3>
-          <p>請核對以下您填寫的摘要；為了最快為您安排花蓮在地專人回覆，建議點下方綠色按鈕一鍵送出 LINE 訊息，或直接撥打專線。</p>
-        </div>
-
-        <div class="summary-box">
-          <div class="summary-row"><span class="summary-key">您的全名</span><span class="summary-val js-sum-name"></span></div>
-          <div class="summary-row"><span class="summary-key">聯絡電話</span><span class="summary-val js-sum-phone"></span></div>
-          <div class="summary-row"><span class="summary-key">房屋位置</span><span class="summary-val js-sum-location"></span></div>
-          <div class="summary-row"><span class="summary-key">房型需求</span><span class="summary-val js-sum-type"></span></div>
-          <div class="summary-row"><span class="summary-key">想了解方案</span><span class="summary-val js-sum-plan"></span></div>
-          <div class="summary-row"><span class="summary-key">方便聯絡時段</span><span class="summary-val js-sum-time"></span></div>
-        </div>
-
-        <div class="success-actions">
-          <a class="btn btn-line js-success-line" href="https://line.me/R/ti/p/@yangu" target="_blank" rel="noopener">🟢 點此直接打開 LINE 傳給諺居專人（@yangu）</a>
-          <a class="btn btn-gold" href="tel:038058989">🟡 直接撥打諺居專線 03-8058989</a>
-        </div>
-      </div>
-    </div>
-  </div>
+<section aria-label="屋主免費評估申請" class="funnel-section" id="lead-funnel">
+<div class="container">
+<div class="funnel-top-card">
+<h2>想輕鬆當花蓮房東？一通電話或一則 LINE 開始</h2>
+<p>專營花蓮市與吉安鄉・整層住家與透天別墅。依屋況與方案透過官方 LINE @yangu 或專線 <span class="num num-amber">03-8058989</span> 一對一免費評估。</p>
+<div class="funnel-top-btns">
+<a class="btn btn-primary" href="tel:038058989"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg><span>直撥專線 <span class="num">03-8058989</span></span></a>
+<a class="btn btn-line" href="https://line.me/R/ti/p/@yangu" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>LINE 免費諮詢（@yangu）</span></a>
+</div>
+</div>
+<div class="funnel-form-card">
+<div class="funnel-form-head">
+<h3 class="heading-ico"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><rect height="4" rx="1" ry="1" width="8" x="8" y="2"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="m9 14 2 2 4-4"></path></svg><span>免費評估花蓮市・吉安鄉包租代管方案</span></h3>
+<p>只需 <span class="num num-amber">30</span> 秒填寫，免出門、免壓力，由花蓮在地專人為您檢視租金行情與合適方案。</p>
+</div>
+<form class="js-yangu-lead-form" novalidate="">
+<div class="form-error js-form-error" role="alert"></div>
+<div aria-hidden="true" class="honeypot-wrap">
+<label for="website_url">請留白</label>
+<input autocomplete="off" id="website_url" name="website_url" tabindex="-1" type="text"/>
+</div>
+<div class="form-field">
+<label class="form-label" for="yanguFullName"><span class="num">1</span>. 您的全名<span class="req-star">*</span></label>
+<input autocomplete="name" class="form-input" id="yanguFullName" name="fullName" placeholder="請輸入您的全名（例如：林先生 / 陳小姐）" required="" type="text"/>
+</div>
+<div class="form-field">
+<label class="form-label" for="yanguPhone"><span class="num">2</span>. 聯絡電話<span class="req-star">*</span></label>
+<input autocomplete="tel" class="form-input" id="yanguPhone" inputmode="tel" name="phone" placeholder="請輸入手機或市話（例如：0912-345-678）" required="" type="tel"/>
+</div>
+<div class="form-field">
+<span class="form-label"><span class="num">3</span>. 房屋位置（專營花蓮市與吉安鄉）<span class="req-star">*</span></span>
+<input name="area" type="hidden" value="花蓮市"/>
+<div aria-label="房屋所在區域" class="choice-grid-2 js-choice-group" data-target="area" role="group">
+<button aria-pressed="true" class="choice-btn active" data-value="花蓮市" type="button">花蓮市</button>
+<button aria-pressed="false" class="choice-btn" data-value="吉安鄉" type="button">吉安鄉</button>
+</div>
+<label class="sr-only" for="yanguAddress">路段或大約地址</label>
+<input class="form-input" id="yanguAddress" name="address" placeholder="請填寫路段或大約地址（例如：林森路附近、北昌一街）" required="" style="margin-top:12px;" type="text"/>
+</div>
+<div class="form-field">
+<span class="form-label"><span class="num">4</span>. 房型需求<span class="req-star">*</span></span>
+<input name="propertyType" type="hidden" value="整層住家"/>
+<div aria-label="房型需求" class="choice-grid-2 js-choice-group" data-target="propertyType" role="group">
+<button aria-pressed="true" class="choice-btn active" data-value="整層住家" type="button">整層住家</button>
+<button aria-pressed="false" class="choice-btn" data-value="透天別墅" type="button">透天別墅</button>
+</div>
+</div>
+<div class="form-field">
+<span class="form-label"><span class="num">5</span>. 想了解方案<span class="opt-tag">（選填）</span></span>
+<input name="plan" type="hidden" value="請專人建議"/>
+<div aria-label="想了解方案" class="choice-grid-3 js-choice-group" data-target="plan" role="group">
+<button aria-pressed="false" class="choice-btn" data-value="包租" type="button">包租</button>
+<button aria-pressed="false" class="choice-btn" data-value="代管" type="button">代管</button>
+<button aria-pressed="true" class="choice-btn active" data-value="請專人建議" type="button">請專人建議</button>
+</div>
+</div>
+<div class="form-field">
+<span class="form-label"><span class="num">6</span>. 方便聯絡時段<span class="opt-tag">（選填）</span></span>
+<input name="contactTime" type="hidden" value="皆可"/>
+<div aria-label="方便聯絡時段" class="choice-grid-2 js-choice-group" data-target="contactTime" role="group">
+<button aria-pressed="false" class="choice-btn" data-value="上午" type="button">上午</button>
+<button aria-pressed="false" class="choice-btn" data-value="下午" type="button">下午</button>
+<button aria-pressed="false" class="choice-btn" data-value="晚上" type="button">晚上</button>
+<button aria-pressed="true" class="choice-btn active" data-value="皆可" type="button">皆可</button>
+</div>
+</div>
+<button class="funnel-submit-btn" type="submit"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><rect height="4" rx="1" ry="1" width="8" x="8" y="2"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="m9 14 2 2 4-4"></path></svg><span>送出免費評估申請</span></button>
+<p class="funnel-privacy-note">您的資料僅供諺居專人聯繫評估使用，絕不外流。詳見 <a href="/privacy/">隱私權政策</a>。</p>
+</form>
+<div aria-live="polite" class="funnel-success js-funnel-success" role="status">
+<div class="success-banner">
+<h3><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg><span>已收到您的免費評估資料</span></h3>
+<p>請核對以下您填寫的摘要；為了最快為您安排花蓮在地專人回覆，建議點下方 LINE 按鈕一鍵傳送，或直接撥打專線。</p>
+</div>
+<div class="summary-box">
+<div class="summary-row"><span class="summary-key">您的全名</span><span class="summary-val js-sum-name"></span></div>
+<div class="summary-row"><span class="summary-key">聯絡電話</span><span class="summary-val num js-sum-phone"></span></div>
+<div class="summary-row"><span class="summary-key">房屋位置</span><span class="summary-val js-sum-location"></span></div>
+<div class="summary-row"><span class="summary-key">房型需求</span><span class="summary-val js-sum-type"></span></div>
+<div class="summary-row"><span class="summary-key">想了解方案</span><span class="summary-val js-sum-plan"></span></div>
+<div class="summary-row"><span class="summary-key">方便聯絡時段</span><span class="summary-val js-sum-time"></span></div>
+</div>
+<div class="success-actions">
+<a class="btn btn-line js-success-line" href="https://line.me/R/ti/p/@yangu" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>直接打開 LINE 傳給諺居專人（@yangu）</span></a>
+<a class="btn btn-primary" href="tel:038058989"><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg><span>直接撥打諺居專線 <span class="num">03-8058989</span></span></a>
+</div>
+</div>
+</div>
+</div>
 </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <div class="footer-brand">
-            <img src="/assets/logo.jpg" alt="諺居包租代管圓形商標" width="62" height="62">
-            <div>
-              <div style="font-size:22px;font-weight:900;color:#F7B500;">諺居包租代管</div>
-              <div style="font-size:16px;color:#E5EDF6;">花蓮市與吉安鄉・整層住家・透天別墅</div>
-            </div>
-          </div>
-          <ul class="footer-legal">
-            <li><strong>公司全銜：</strong>諺居租賃住宅包租代管有限公司</li>
-            <li><strong>統一編號：</strong>00170887</li>
-            <li><strong>住宅服務業登記證字號：</strong>(113)花租登字第0022號</li>
-            <li><strong>公司地址：</strong>花蓮市富陽路46號1樓</li>
-            <li><strong>服務專線：</strong><a href="tel:038058989" style="color:#F7B500;font-weight:900;">03-8058989</a></li>
-            <li><strong>官方 LINE：</strong><a href="https://line.me/R/ti/p/@yangu" target="_blank" rel="noopener" style="color:#4ADE80;font-weight:900;">@yangu</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <div class="footer-title">網站快速導覽</div>
-          <ul class="footer-links">
-            <li><a href="/">首頁</a></li>
-            <li><a href="/baozu/">包租方案</a></li>
-            <li><a href="/daiguan/">代管方案</a></li>
-            <li><a href="/area/hualien-city/">花蓮市專頁</a></li>
-            <li><a href="/area/jian/">吉安鄉專頁</a></li>
-            <li><a href="/tools/">房東試算工具</a></li>
-            <li><a href="/blog/">房東知識庫</a></li>
-            <li><a href="/faq/">常見問題</a></li>
-            <li><a href="/about/">關於諺居</a></li>
-            <li><a href="/contact/">聯絡我們</a></li>
-            <li><a href="/privacy/">隱私權政策</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <div class="footer-title">掃碼加入官方 LINE</div>
-          <div class="footer-qr-card">
-            <img src="/assets/line-qr.png" alt="諺居官方 LINE @yangu QR Code" width="106" height="106">
-            <div>
-              <div style="font-size:20px;font-weight:900;color:#0B2D5C;">LINE ID：@yangu</div>
-              <p style="font-size:16px;line-height:1.55;margin:6px 0 10px;color:#374151;">手機直接掃碼或點擊加入，傳照片即可一對一免費評估租金行情。</p>
-              <a href="https://line.me/R/ti/p/@yangu" target="_blank" rel="noopener" style="display:inline-block;background:#06C755;color:#FFFFFF;font-weight:900;font-size:17px;padding:8px 14px;border-radius:10px;text-decoration:none;">開啟 LINE 加入</a>
-            </div>
-          </div>
-        </div>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="footer-brand">
+<img alt="諺居包租代管圓形商標" height="52" src="/assets/logo.jpg" width="52"/>
+<div>
+<div class="footer-brand-name">諺居包租代管</div>
+<div class="footer-brand-sub">花蓮市與吉安鄉・整層住家・透天別墅</div>
+</div>
+</div>
+<ul class="footer-legal">
+<li><strong>公司全銜：</strong>諺居租賃住宅包租代管有限公司</li>
+<li><strong>統一編號：</strong><span class="num num-amber">00170887</span></li>
+<li><strong>住宅服務業登記證字號：</strong><span class="num num-amber">(113)花租登字第0022號</span></li>
+<li><strong>公司地址：</strong>花蓮市富陽路<span class="num">46</span>號<span class="num">1</span>樓</li>
+<li><strong>服務專線：</strong><a href="tel:038058989"><span class="num num-amber">03-8058989</span></a></li>
+<li><strong>官方 LINE：</strong><a class="footer-line-link" href="https://line.me/R/ti/p/@yangu" rel="noopener" target="_blank">@yangu</a></li>
+</ul>
+</div>
+<div>
+<div class="footer-title">網站快速導覽</div>
+<ul class="footer-links">
+<li><a href="/">首頁</a></li>
+<li><a href="/baozu/">包租方案</a></li>
+<li><a href="/daiguan/">代管方案</a></li>
+<li><a href="/area/hualien-city/">花蓮市專頁</a></li>
+<li><a href="/area/jian/">吉安鄉專頁</a></li>
+<li><a href="/tools/">房東試算工具</a></li>
+<li><a href="/blog/">房東知識庫</a></li>
+<li><a href="/faq/">常見問題</a></li>
+<li><a href="/about/">關於諺居</a></li>
+<li><a href="/contact/">聯絡我們</a></li>
+<li><a href="/privacy/">隱私權政策</a></li>
+</ul>
+</div>
+<div>
+<div class="footer-title">掃碼加入官方 LINE</div>
+<div class="footer-qr-card">
+<img alt="諺居官方 LINE @yangu QR Code" height="104" src="/assets/line-qr.png" width="104"/>
+<div>
+<div class="footer-qr-id">LINE ID：@yangu</div>
+<p class="footer-qr-desc">手機直接掃碼或點擊加入，傳照片即可一對一免費評估租金行情。</p>
+<a class="footer-qr-btn" href="https://line.me/R/ti/p/@yangu" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico ico-sm" viewbox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>開啟 LINE 加入</span></a>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+        © <span class="num">2026</span> 諺居租賃住宅包租代管有限公司 版權所有｜服務範圍僅限花蓮市與吉安鄉之整層住家與透天別墅包租、代管服務。
       </div>
-
-      <div class="footer-bottom">
-        © 2026 諺居租賃住宅包租代管有限公司 版權所有｜服務範圍僅限花蓮市與吉安鄉之整層住家與透天別墅包租、代管服務。
-      </div>
-    </div>
-  </footer>
-
-  <div class="sticky-bottom-bar" role="region" aria-label="快速聯絡列">
-    <div class="sticky-bar-grid">
-      <a class="sticky-btn-call" href="tel:038058989"><span>📞 電話諮詢</span><small>03-8058989</small></a>
-      <a class="sticky-btn-line" href="https://line.me/R/ti/p/@yangu" target="_blank" rel="noopener"><span>💬 加 LINE</span><small>免費評估</small></a>
-    </div>
-  </div>
-
-  <script src="/assets/config.js"></script>
-  <script src="/assets/funnel.js"></script>
-  
+</div>
+</footer>
+<div aria-label="快速聯絡列" class="sticky-bottom-bar" role="region">
+<div class="sticky-bar-grid">
+<a class="sticky-btn-call" href="tel:038058989">
+<svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+<span class="sticky-btn-text"><span>電話諮詢</span><small class="num">03-8058989</small></span>
+</a>
+<a class="sticky-btn-line" href="https://line.me/R/ti/p/@yangu" rel="noopener" target="_blank">
+<svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>
+<span class="sticky-btn-text"><span>加 LINE</span><small>免費評估</small></span>
+</a>
+</div>
+</div>
+<script src="/assets/config.js"></script>
+<script src="/assets/funnel.js"></script>
 <script>
 (function () {
   const RENT_DATA = {"total_n": 504, "overall": {"n": 504, "p25": 13000, "p50": 15000, "p75": 18000}, "overall_by_room": {"2": {"n": 232, "p25": 12000, "p50": 14000, "p75": 18000}, "3": {"n": 201, "p25": 13500, "p50": 15000, "p75": 18000}, "4": {"n": 71, "p25": 15000, "p50": 19800, "p75": 23000}}, "overall_by_type": {"整層住家": {"n": 455, "p25": 13000, "p50": 15000, "p75": 18000}, "透天別墅": {"n": 49, "p25": 18000, "p50": 20000, "p75": 25000}}, "by_area": {"花蓮市": {"n": 284, "p25": 13000, "p50": 15000, "p75": 18000}, "吉安鄉": {"n": 130, "p25": 13000, "p50": 16000, "p75": 20000}}, "by_area_room": {"花蓮市_2": {"n": 133, "p25": 11600, "p50": 14000, "p75": 17000}, "吉安鄉_3": {"n": 53, "p25": 13500, "p50": 16000, "p75": 20000}, "吉安鄉_2": {"n": 56, "p25": 12200, "p50": 15000, "p75": 19000}, "花蓮市_4": {"n": 40, "p25": 15000, "p50": 18500, "p75": 20500}, "花蓮市_3": {"n": 111, "p25": 14000, "p50": 15000, "p75": 17000}, "吉安鄉_4": {"n": 21, "p25": 14000, "p50": 20000, "p75": 23000}}, "by_area_type": {"花蓮市_整層住家": {"n": 259, "p25": 12000, "p50": 15000, "p75": 17000}, "吉安鄉_整層住家": {"n": 111, "p25": 13000, "p50": 15000, "p75": 19300}, "花蓮市_透天別墅": {"n": 25, "p25": 18000, "p50": 20000, "p75": 23000}, "吉安鄉_透天別墅": {"n": 19, "p25": 17500, "p50": 20000, "p75": 24000}}, "roads": [{"area": "花蓮市", "road": "德安二街", "n": 19, "p25": 14500, "p50": 15000, "p75": 16200}, {"area": "花蓮市", "road": "林森路", "n": 15, "p25": 14000, "p50": 15000, "p75": 19000}, {"area": "花蓮市", "road": "中美路", "n": 11, "p25": 14500, "p50": 16000, "p75": 18500}, {"area": "吉安鄉", "road": "北昌一街", "n": 10, "p25": 17500, "p50": 19000, "p75": 19900}, {"area": "花蓮市", "road": "國盛一街", "n": 9, "p25": 14000, "p50": 16000, "p75": 18000}, {"area": "花蓮市", "road": "中興路", "n": 9, "p25": 14000, "p50": 18000, "p75": 23000}, {"area": "花蓮市", "road": "國民八街", "n": 9, "p25": 12500, "p50": 16000, "p75": 18000}, {"area": "花蓮市", "road": "國富十街", "n": 9, "p25": 9000, "p50": 9000, "p75": 14000}, {"area": "花蓮市", "road": "中正路", "n": 8, "p25": 14000, "p50": 16000, "p75": 16700}, {"area": "花蓮市", "road": "南京街", "n": 8, "p25": 12800, "p50": 15500, "p75": 17800}, {"area": "花蓮市", "road": "榮正街", "n": 8, "p25": 14800, "p50": 15500, "p75": 17200}, {"area": "吉安鄉", "road": "建昌路", "n": 7, "p25": 13500, "p50": 14000, "p75": 15500}, {"area": "花蓮市", "road": "莊敬路", "n": 7, "p25": 14000, "p50": 14000, "p75": 22500}, {"area": "花蓮市", "road": "國盛八街", "n": 7, "p25": 13500, "p50": 15000, "p75": 17000}, {"area": "吉安鄉", "road": "昌隆三街", "n": 7, "p25": 16500, "p50": 20000, "p75": 22000}, {"area": "花蓮市", "road": "國盛四街", "n": 6, "p25": 11700, "p50": 13000, "p75": 14800}, {"area": "花蓮市", "road": "中山路", "n": 6, "p25": 15000, "p50": 19000, "p75": 21500}, {"area": "吉安鄉", "road": "自強路", "n": 6, "p25": 11500, "p50": 13500, "p75": 14000}, {"area": "花蓮市", "road": "球崙二路", "n": 5, "p25": 12000, "p50": 13000, "p75": 14000}, {"area": "花蓮市", "road": "德安六街", "n": 5, "p25": 13000, "p50": 14000, "p75": 18000}, {"area": "花蓮市", "road": "重慶路", "n": 5, "p25": 16000, "p50": 20000, "p75": 20000}, {"area": "花蓮市", "road": "中華路", "n": 5, "p25": 15000, "p50": 15000, "p75": 18000}, {"area": "花蓮市", "road": "富強路", "n": 5, "p25": 15000, "p50": 18000, "p75": 19000}, {"area": "花蓮市", "road": "國盛三街", "n": 5, "p25": 11000, "p50": 15000, "p75": 19000}, {"area": "花蓮市", "road": "國富九街", "n": 5, "p25": 10000, "p50": 11000, "p75": 11000}, {"area": "花蓮市", "road": "華廈街", "n": 5, "p25": 14000, "p50": 15000, "p75": 15000}, {"area": "花蓮市", "road": "國富十七街", "n": 5, "p25": 10000, "p50": 13000, "p75": 15000}, {"area": "花蓮市", "road": "建林街", "n": 5, "p25": 11000, "p50": 12000, "p75": 12000}]};
 
-  // 工具頁籤切換
   const tabs = document.querySelectorAll(".tool-tab-btn");
   const panels = document.querySelectorAll(".tool-panel");
   function activateTab(tabId) {
@@ -461,7 +414,6 @@
     return "$" + Math.round(n).toLocaleString("en-US");
   }
 
-  // ============ 工具 1：504 筆租金行情試算 ============
   const rState = { area: "花蓮市", type: "整層住家", rooms: 3, cond: 1.0, bonuses: new Set(), road: "" };
 
   function bindGroup(id, key, conv) {
@@ -515,7 +467,7 @@
 
     document.getElementById("rentResultTitle").textContent = rState.area + roadTxt + "・" + rState.type + "・" + rState.rooms + "房 參考月租";
     document.getElementById("rentSampleBadge").textContent = src;
-    document.getElementById("rentRangeVal").innerHTML = fmt(p25) + " ～ " + fmt(p75) + ' <span style="font-size:20px;color:#FFFFFF;">元／月</span>';
+    document.getElementById("rentRangeVal").innerHTML = fmt(p25) + " ～ " + fmt(p75) + ' <span class="result-big-unit">元／月</span>';
     document.getElementById("rentP25").textContent = fmt(p25);
     document.getElementById("rentP50").textContent = fmt(p50);
     document.getElementById("rentP75").textContent = fmt(p75);
@@ -529,7 +481,7 @@
     const kw = (q || "").trim();
     const list = RENT_DATA.roads.filter(r => !kw || r.road.includes(kw) || r.area.includes(kw));
     if (!list.length) {
-      box.innerHTML = '<div style="padding:16px;font-size:19px;color:#4B5563;">查無符合「' + kw + '」的公開路段樣本，歡迎直接點上方 LINE 免費查詢您自家門牌行情。</div>';
+      box.innerHTML = '<div style="padding:16px;font-size:18px;color:var(--ink-muted);">查無符合「' + kw + '」的公開路段樣本，歡迎直接點上方 LINE 免費查詢您自家門牌行情。</div>';
       return;
     }
     box.innerHTML = list.map(r => `
@@ -539,7 +491,7 @@
           <span class="road-card-area">${r.area}</span>
         </div>
         <div class="road-card-rent">主力 ${fmt(r.p50)}／月</div>
-        <div class="road-card-meta">區間 ${fmt(r.p25)}～${fmt(r.p75)}（${r.n} 筆實價）</div>
+        <div class="road-card-meta">區間 <span class="num">${fmt(r.p25)}～${fmt(r.p75)}</span>（<span class="num">${r.n}</span> 筆實價）</div>
       </div>
     `).join("");
     box.querySelectorAll(".road-card").forEach(el => {
@@ -556,7 +508,6 @@
   renderRent();
   renderRoads("");
 
-  // ============ 工具 2：空置損失試算 ============
   function renderVacancy() {
     const rent = parseInt(document.getElementById("vacRentSlider").value, 10);
     const months = parseInt(document.getElementById("vacMonthSlider").value, 10);
@@ -592,7 +543,6 @@
   });
   renderVacancy();
 
-  // ============ 工具 3：租金投報率試算 ============
   function renderRoi() {
     const priceWan = Math.max(50, parseFloat(document.getElementById("roiPriceInput").value) || 0);
     const rent = Math.max(0, parseFloat(document.getElementById("roiRentInput").value) || 0);
@@ -614,7 +564,6 @@
   });
   renderRoi();
 
-  // ============ 工具 4：老屋輕整理 CP 值健檢 ============
   let rehabArea = "花蓮市";
   const REHAB_ITEMS = [
     { id: "junk", title: "舊家具與雜物堆積", desc: "前屋主或長輩留下的老舊衣櫃、床架與雜物，讓空間顯得狹窄昏暗。", priority: 1, weeks: 2, cp: "CP 值極高・花小錢見效最快", tip: "優先清運無用雜物與老舊家具，把客廳與臥室空間感釋放出來，看屋好感度立刻大幅提升。" },
@@ -639,8 +588,8 @@
     <label class="check-card" id="rc-${item.id}">
       <input type="checkbox" value="${item.id}">
       <div>
-        <div style="font-size:20px;font-weight:900;color:#081C38;">${item.title}</div>
-        <div style="font-size:17px;color:#4B5563;margin-top:4px;">${item.desc}</div>
+        <div class="rehab-title">${item.title}</div>
+        <div class="rehab-desc">${item.desc}</div>
       </div>
     </label>
   `).join("");
@@ -669,8 +618,8 @@
       box.innerHTML = chosen.map((item, idx) => `
         <div class="card">
           <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
-            <span class="card-badge" style="margin:0;background:#081C38;color:#F7B500;">第 ${idx + 1} 優先</span>
-            <span class="card-badge" style="margin:0;background:#ECFDF5;color:#146C43;border:1.5px solid #A7F3D0;">${item.cp}</span>
+            <span class="card-tag" style="margin:0;background:var(--navy);color:var(--amber);border-color:var(--navy);">第 ${idx + 1} 優先</span>
+            <span class="card-tag" style="margin:0;">${item.cp}</span>
           </div>
           <h3 style="margin-bottom:6px;">${item.title}</h3>
           <p>${item.tip}</p>
@@ -684,6 +633,5 @@
   renderRehab();
 })();
 </script>
-
 </body>
 </html>
