@@ -100,7 +100,7 @@
         }
         if (!area) errors.push("請選擇房屋位置（花蓮市或吉安鄉）");
         if (!address) errors.push("請填寫「路段或大約地址」");
-        if (!propertyType) errors.push("請選擇房型需求（整層住家或透天別墅）");
+        if (!propertyType) errors.push("請選擇案件類型（獨立門牌的套房、華廈大樓案件或透天別墅案件）");
 
         if (errors.length > 0) {
           if (errorBox) {
