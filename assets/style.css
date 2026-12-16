@@ -1,5 +1,5 @@
 /* ==========================================================================
-   諺居包租代管官方網站｜方案 4.B 高存在感亮金黃 × 銀髮族手機優先設計系統
+   諺居包租代管官方網站｜官方網站樣式表
    ========================================================================== */
 :root {
   --gold: #F7B500;
@@ -92,7 +92,7 @@ textarea:focus-visible {
   padding: 0 18px;
 }
 
-/* ==================== 頂部深海藍高對比導覽列 ==================== */
+/* ==================== 頂部導覽列 ==================== */
 .site-header {
   position: sticky;
   top: 0;
@@ -217,7 +217,7 @@ textarea:focus-visible {
   border-color: var(--gold);
 }
 
-/* ==================== 亮金黃主視覺 Hero（方案 4.B 核心識別） ==================== */
+/* ==================== 主視覺 Hero ==================== */
 .hero {
   background: linear-gradient(180deg, #FFCA28 0%, #F7B500 55%, #F2AD00 100%);
   color: var(--ink);
@@ -581,7 +581,7 @@ textarea:focus-visible {
   line-height: 1.7;
 }
 
-/* 銀髮大字對照卡（手機絕不擠成窄表格） */
+/* 方案比較卡片 */
 .compare-cards {
   display: grid;
   grid-template-columns: 1fr;
@@ -661,7 +661,7 @@ textarea:focus-visible {
   color: var(--ink);
 }
 
-/* ==================== 手風琴 FAQ（超大熱區） ==================== */
+/* ==================== 常見問題收合區塊 ==================== */
 .faq-list {
   display: grid;
   gap: 14px;
@@ -1043,7 +1043,7 @@ textarea:focus-visible {
   scroll-margin-top: 86px;
 }
 
-/* ==================== 每頁底部統一「收集名單漏斗」 ==================== */
+/* ==================== 底部免費評估申請區塊 ==================== */
 .funnel-section {
   background: linear-gradient(180deg, #F7B500 0%, #F2AD00 100%);
   padding: 40px 0 46px;
@@ -1451,7 +1451,7 @@ textarea:focus-visible {
   background: #FFFFFF;
 }
 
-/* ==================== 平板與電腦版響應式（手機優先，電腦版置中寬版） ==================== */
+/* ==================== 平板與電腦版響應式排版 ==================== */
 @media (min-width: 720px) {
   .hero-actions {
     grid-template-columns: 1fr 1fr;

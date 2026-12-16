@@ -1,5 +1,5 @@
 /* ==========================================================================
-   諺居包租代管｜共用互動腳本（手機導覽、手風琴、全站統一雙層收集名單漏斗）
+   諺居包租代管｜共用互動腳本（導覽選單、常見問題收合、諮詢評估表單）
    ========================================================================== */
 (function () {
   "use strict";
@@ -44,7 +44,7 @@
     });
   }
 
-  // 3. 收集名單漏斗（單選大按鈕群組 + 驗證 + Webhook/備援 + 原地確認畫面）
+  // 3. 諮詢評估表單（選項切換 + 驗證 + 送出與確認畫面）
   function initLeadFunnels() {
     const forms = document.querySelectorAll(".js-yangu-lead-form");
     forms.forEach(function (form) {
@@ -171,7 +171,7 @@
           "方便聯絡時段：" + contactTime;
         const lineHref = CFG.lineOaMessageBase + encodeURIComponent(lineMsg);
 
-        // 原地無跳轉切換為特大字確認畫面
+        // 原地切換為送出確認畫面
         const card = form.closest(".funnel-form-card");
         const successBox = card ? card.querySelector(".js-funnel-success") : null;
         if (successBox) {
