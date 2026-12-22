@@ -264,7 +264,7 @@ li {
 .nav-desktop {
   display: none;
   align-items: center;
-  gap: 2px;
+  gap: 0;
   flex-shrink: 0;
 }
 
@@ -272,10 +272,10 @@ li {
   display: inline-flex;
   align-items: center;
   min-height: 48px;
-  padding: 0 8px;
+  padding: 0 6px;
   color: var(--navy);
   text-decoration: none;
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 700;
   border-bottom: 2px solid transparent;
   white-space: nowrap;
@@ -290,14 +290,15 @@ li {
 .nav-desktop a.nav-cta {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  margin-left: 10px;
-  min-height: 48px;
-  padding: 0 16px;
+  gap: 5px;
+  margin-left: 6px;
+  min-height: 46px;
+  padding: 0 12px;
   border: 1px solid var(--line-green);
   border-radius: var(--radius);
   background: var(--line-green);
   color: #FFFFFF;
+  font-size: 14.5px;
   font-weight: 700;
 }
 
@@ -2446,5 +2447,364 @@ li {
 @media (min-width: 1040px) {
   .micro-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1180px) {
+  .nav-desktop {
+    gap: 2px;
+  }
+
+  .nav-desktop a {
+    padding: 0 8px;
+    font-size: 15px;
+  }
+
+  .nav-desktop a.nav-cta {
+    margin-left: 10px;
+    padding: 0 15px;
+  }
+}
+
+/* ==================== 花蓮房東語音電台 Podcast 專區與文章頂部播放器 ==================== */
+.podcast-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+.podcast-episode-card {
+  background: var(--surface);
+  border: 1px solid var(--navy);
+  border-top: 4px solid var(--amber);
+  border-radius: var(--radius);
+  padding: 26px 22px;
+  scroll-margin-top: 96px;
+}
+
+.podcast-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-bottom: 14px;
+}
+
+.podcast-ep-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 11px;
+  background: var(--navy);
+  color: var(--amber);
+  border-radius: var(--radius);
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.podcast-meta-text {
+  font-size: 15px;
+  color: var(--ink-muted);
+  font-weight: 700;
+}
+
+.podcast-status-live,
+.podcast-status-pending {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.podcast-status-live {
+  background: var(--navy-tint);
+  color: var(--navy);
+  border: 1px solid var(--navy);
+}
+
+.podcast-status-pending {
+  background: var(--bg-alt);
+  color: var(--amber-text);
+  border: 1px solid var(--amber);
+}
+
+.podcast-ep-title {
+  font-size: clamp(22px, 3.6vw, 28px);
+  color: var(--navy);
+  margin: 0 0 12px;
+  line-height: 1.38;
+}
+
+.podcast-ep-summary {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--ink);
+  margin: 0 0 20px;
+}
+
+.podcast-video-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--navy-deep);
+  border: 1px solid var(--navy);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.podcast-video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.podcast-pending-box {
+  background: var(--bg);
+  border: 1px solid var(--navy);
+  border-left: 4px solid var(--amber);
+  border-radius: var(--radius);
+  padding: 20px 20px;
+  margin-bottom: 20px;
+}
+
+.podcast-pending-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.podcast-pending-box p {
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--ink);
+  margin: 0;
+}
+
+.podcast-mini-list {
+  margin: 14px 0 0;
+  padding-left: 20px;
+}
+
+.podcast-mini-list li {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.podcast-highlights {
+  background: var(--bg-alt);
+  border: 1px solid var(--navy-line-soft);
+  border-radius: var(--radius);
+  padding: 20px 20px;
+  margin-bottom: 18px;
+}
+
+.podcast-highlights h3 {
+  font-size: 20px;
+  color: var(--navy);
+  margin: 0 0 14px;
+}
+
+.podcast-hl-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.podcast-hl-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--navy-line-soft);
+  border-left: 3px solid var(--amber);
+  border-radius: var(--radius);
+  margin: 0;
+}
+
+.podcast-hl-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 34px;
+  background: var(--navy);
+  color: var(--amber);
+  border-radius: var(--radius);
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.podcast-hl-lead {
+  display: block;
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--navy);
+  line-height: 1.45;
+  margin-bottom: 4px;
+}
+
+.podcast-hl-detail {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink);
+  margin: 0;
+}
+
+.podcast-transcript {
+  border: 1px solid var(--navy-line-soft);
+  border-radius: var(--radius);
+  background: var(--bg);
+  margin-bottom: 20px;
+}
+
+.podcast-transcript summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 12px 18px;
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--navy);
+  cursor: pointer;
+  list-style: none;
+}
+
+.podcast-transcript summary::-webkit-details-marker {
+  display: none;
+}
+
+.podcast-transcript[open] summary {
+  border-bottom: 1px solid var(--navy-line-soft);
+  background: var(--navy-tint);
+}
+
+.podcast-transcript-body {
+  padding: 18px 20px;
+}
+
+.podcast-transcript-body p {
+  font-size: 17px;
+  line-height: 1.85;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.podcast-transcript-body p:last-child {
+  margin-bottom: 0;
+}
+
+.podcast-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.podcast-card-actions .btn {
+  flex: 1 1 220px;
+}
+
+/* 部落格文章頂部「用聽的 3 分鐘重點」播放器卡片 */
+.article-podcast-card {
+  background: var(--bg);
+  border: 1px solid var(--navy);
+  border-left: 4px solid var(--amber);
+  border-radius: var(--radius);
+  padding: 22px 20px;
+  margin: 0 0 28px;
+}
+
+.article-podcast-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.article-podcast-kicker {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--amber-text);
+}
+
+.article-podcast-title {
+  font-size: 22px;
+  color: var(--navy);
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.article-podcast-desc {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--ink);
+  margin: 0 0 16px;
+}
+
+/* 首頁與知識庫語音電台橫幅 */
+.podcast-promo-banner {
+  background: var(--surface);
+  border: 1px solid var(--navy);
+  border-left: 4px solid var(--amber);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.podcast-promo-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 900;
+  color: var(--amber-text);
+  margin-bottom: 6px;
+}
+
+.podcast-promo-banner h3 {
+  font-size: 22px;
+  color: var(--navy);
+  margin: 0 0 6px;
+}
+
+.podcast-promo-banner p {
+  font-size: 17px;
+  color: var(--ink);
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .podcast-episode-card {
+    padding: 32px 32px;
+  }
+
+  .article-podcast-card {
+    padding: 26px 26px;
+  }
+
+  .podcast-promo-banner {
+    grid-template-columns: 1.45fr 0.55fr;
+    padding: 26px 28px;
   }
 }
