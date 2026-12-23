@@ -2146,6 +2146,12 @@ li {
   margin: 0;
 }
 
+.resource-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 /* 真實代管案例牆 */
 .case-card {
   background: var(--surface);
