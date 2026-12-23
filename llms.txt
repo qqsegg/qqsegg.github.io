@@ -76,6 +76,7 @@
 
 ## 花蓮房東語音電台 Podcast（共 1 集）
 - [花蓮房東語音電台專區](https://qqsegg.github.io/podcast/): 專為花蓮市與吉安鄉獨立門牌的套房、華廈大樓案件與透天別墅案件屋主製作的 3 分鐘聲音專欄。
+- [Podcast RSS Feed（Spotify / Apple Podcasts 相容）](https://qqsegg.github.io/podcast.xml): 官網自動產製之標準 RSS 2.0 + iTunes 節目訂閱源。
 - [EP01｜591掛一個月租不掉先別降價！三分鐘抓出空置卡關點｜諺居包租代管](https://qqsegg.github.io/podcast/#ep01): 花蓮市跟吉安鄉的房東朋友你好，歡迎收聽花蓮房東語音電台第一集，我是陪你顧房子的在地房管顧問。不管你現在正在開車還是散步，給我三分鐘，我們來聊一個自租屋主常遇到的難題：房子掛在 591 一個多月了，怎麼都租不掉？（YouTube：https://www.youtube.com/watch?v=0XNMGA8g-6Y）｜對應專欄：https://qqsegg.github.io/blog/hualien-591-vacancy-three-stage-diagnosis/
 
 ## 官方已驗證平台清單

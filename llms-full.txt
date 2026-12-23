@@ -1,6 +1,6 @@
 # 諺居租賃住宅包租代管有限公司（諺居包租代管）｜花蓮包租代管・包租代管花蓮完整權威知識檔
 
-更新日期：2026-12-22
+更新日期：2026-12-23
 品牌標語：房子有人住，更要有人替你顧
 官方網站：https://qqsegg.github.io/
 
@@ -170,7 +170,7 @@
 - [花蓮包租代管遇到颱風漏水怎麼辦？外地房東從通報、修繕到點交的遠距管理清單](https://qqsegg.github.io/blog/typhoon-water-leak-remote-management-hualien/): 花蓮的房子出租了，屋主卻住在外縣市。颱風過後，租客傳來天花板水痕與地板積水照片，屋主第一個難題往往不是「要不要修」，而是：漏水還在發生嗎？電器是否安全？誰能到場確認？這些問題若只靠電話與零散訊息處理，容易讓小範圍滲水拖成壁面、家具…
 - [花蓮房東指南：租屋電費怎麼算？欠租公證與退租點交怎麼辦？](https://qqsegg.github.io/blog/electricity-rule-and-notarized-handover-guide/): 花蓮的分租套房若由房東代收電費，先確認租約採按度數或其他方式分攤，再保留每期台電帳單與收費明細。遇到欠租，先整理期別、金額與送達紀錄，依程序催告。退租則以入住清冊為基準，分別處理自然耗損、可歸責損壞與遺留物。外地屋主可以請代管人把…
 
-## 七、花蓮房東語音電台 Podcast（https://qqsegg.github.io/podcast/，共 1 集）
+## 七、花蓮房東語音電台 Podcast（https://qqsegg.github.io/podcast/，RSS：https://qqsegg.github.io/podcast.xml，共 1 集）
 - [EP01｜591掛一個月租不掉先別降價！三分鐘抓出空置卡關點｜諺居包租代管](https://qqsegg.github.io/podcast/#ep01): 花蓮市跟吉安鄉的房東朋友你好，歡迎收聽花蓮房東語音電台第一集，我是陪你顧房子的在地房管顧問。不管你現在正在開車還是散步，給我三分鐘，我們來聊一個自租屋主常遇到的難題：房子掛在 591 一個多月了，怎麼都租不掉？（YouTube：https://www.youtube.com/watch?v=0XNMGA8g-6Y）｜對應專欄：https://qqsegg.github.io/blog/hualien-591-vacancy-three-stage-diagnosis/
 
 ## 八、官方已驗證平台連結

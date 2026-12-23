@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>花蓮房東語音電台｜諺居包租代管</title>
+    <link>https://qqsegg.github.io/podcast/</link>
+    <language>zh-tw</language>
+    <copyright>© 諺居租賃住宅包租代管有限公司</copyright>
+    <lastBuildDate>Tue, 22 Dec 2026 20:35:00 +0800</lastBuildDate>
+    <atom:link href="https://qqsegg.github.io/podcast.xml" rel="self" type="application/rss+xml" />
+    <description>房子有人住，更要有人替你顧。《花蓮房東語音電台》由政府合法立案的諺居租賃住宅包租代管有限公司（登記證 (113)花租登字第0022號）在地團隊製作，專為花蓮市與吉安鄉之獨立門牌的套房、華廈大樓案件與透天別墅案件屋主錄製。每集約三分鐘，陪你在開車、散步或休息空檔，聽懂花蓮實價開價、自租空置止損、外地遠端管理、租客篩選與點交修繕實務，讓花蓮房東安心省心收租。節目專區與完整講稿重點請見官網 https://qqsegg.github.io/podcast/ ；免費評估自家門牌租金行情與包租代管方案，歡迎加入諺居官方 LINE @yangu（https://line.me/R/ti/p/@yangu）。</description>
+    <itunes:author>諺居包租代管</itunes:author>
+    <itunes:subtitle>房子有人住，更要有人替你顧｜花蓮市與吉安鄉房東的 3 分鐘收租實務專欄</itunes:subtitle>
+    <itunes:summary>房子有人住，更要有人替你顧。《花蓮房東語音電台》由政府合法立案的諺居租賃住宅包租代管有限公司（登記證 (113)花租登字第0022號）在地團隊製作，專為花蓮市與吉安鄉之獨立門牌的套房、華廈大樓案件與透天別墅案件屋主錄製。每集約三分鐘，陪你在開車、散步或休息空檔，聽懂花蓮實價開價、自租空置止損、外地遠端管理、租客篩選與點交修繕實務，讓花蓮房東安心省心收租。節目專區與完整講稿重點請見官網 https://qqsegg.github.io/podcast/ ；免費評估自家門牌租金行情與包租代管方案，歡迎加入諺居官方 LINE @yangu（https://line.me/R/ti/p/@yangu）。</itunes:summary>
+    <podcast:locked>no</podcast:locked>
+    <itunes:owner>
+      <itunes:name>諺居包租代管</itunes:name>
+      <itunes:email>yangu8058989@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://qqsegg.github.io/podcast/cover.jpg" />
+    <image>
+      <url>https://qqsegg.github.io/podcast/cover.jpg</url>
+      <title>花蓮房東語音電台｜諺居包租代管</title>
+      <link>https://qqsegg.github.io/podcast/</link>
+    </image>
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>EP01｜591掛一個月租不掉先別降價！三分鐘抓出空置卡關點</title>
+      <itunes:title>EP01｜591掛一個月租不掉先別降價！三分鐘抓出空置卡關點</itunes:title>
+      <link>https://qqsegg.github.io/podcast/#ep01</link>
+      <guid isPermaLink="false">yangu-podcast-ep01</guid>
+      <pubDate>Tue, 22 Dec 2026 20:35:00 +0800</pubDate>
+      <description>花蓮市跟吉安鄉的房東朋友你好，歡迎收聽花蓮房東語音電台第一集，我是陪你顧房子的在地房管顧問。不管你現在正在開車還是散步，給我三分鐘，我們來聊一個自租屋主常遇到的難題：房子掛在 591 一個多月了，怎麼都租不掉？
+
+本集重點整理：
+1. 先分清楚你是卡在哪一關。
+2. 先拿實價行情對照，別憑感覺定價。
+3. 算一筆實在的空置帳。
+
+完整文字講稿與節目專區：https://qqsegg.github.io/podcast/#ep01
+延伸閱讀房東專欄：https://qqsegg.github.io/blog/hualien-591-vacancy-three-stage-diagnosis/
+
+房子有人住，更要有人替你顧。諺居包租代管專營花蓮市與吉安鄉之獨立門牌的套房、華廈大樓案件與透天別墅案件包租與代管服務。想免費了解自家門牌實價行情或一對一評估方案，歡迎加入諺居官方 LINE @yangu（https://line.me/R/ti/p/@yangu），或至官網 https://qqsegg.github.io/ 預約。（諺居租賃住宅包租代管有限公司｜(113)花租登字第0022號）</description>
+      <content:encoded><![CDATA[<p>花蓮市跟吉安鄉的房東朋友你好，歡迎收聽花蓮房東語音電台第一集，我是陪你顧房子的在地房管顧問。不管你現在正在開車還是散步，給我三分鐘，我們來聊一個自租屋主常遇到的難題：房子掛在 591 一個多月了，怎麼都租不掉？</p><p>本集重點整理：<br/>1. 先分清楚你是卡在哪一關。<br/>2. 先拿實價行情對照，別憑感覺定價。<br/>3. 算一筆實在的空置帳。</p><p>完整文字講稿與節目專區：https://qqsegg.github.io/podcast/#ep01<br/>延伸閱讀房東專欄：https://qqsegg.github.io/blog/hualien-591-vacancy-three-stage-diagnosis/</p><p>房子有人住，更要有人替你顧。諺居包租代管專營花蓮市與吉安鄉之獨立門牌的套房、華廈大樓案件與透天別墅案件包租與代管服務。想免費了解自家門牌實價行情或一對一評估方案，歡迎加入諺居官方 LINE @yangu（https://line.me/R/ti/p/@yangu），或至官網 https://qqsegg.github.io/ 預約。（諺居租賃住宅包租代管有限公司｜(113)花租登字第0022號）</p>]]></content:encoded>
+      <itunes:summary>花蓮市跟吉安鄉的房東朋友你好，歡迎收聽花蓮房東語音電台第一集，我是陪你顧房子的在地房管顧問。不管你現在正在開車還是散步，給我三分鐘，我們來聊一個自租屋主常遇到的難題：房子掛在 591 一個多月了，怎麼都租不掉？ 房子有人住，更要有人替你顧。</itunes:summary>
+      <enclosure url="https://qqsegg.github.io/podcast/audio/EP01.mp3" length="4508972" type="audio/mpeg" />
+      <itunes:duration>188</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://qqsegg.github.io/podcast/cover.jpg" />
+    </item>
+  </channel>
+</rss>
