@@ -9,7 +9,7 @@
     <link>https://qqsegg.github.io/podcast/</link>
     <language>zh-tw</language>
     <copyright>© 諺居租賃住宅包租代管有限公司</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 20:35:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="https://qqsegg.github.io/podcast.xml" rel="self" type="application/rss+xml" />
     <description>房子有人住，更要有人替你顧。《花蓮房東語音電台》由政府合法立案的諺居租賃住宅包租代管有限公司（登記證 (113)花租登字第0022號）在地團隊製作，專為花蓮市與吉安鄉之獨立門牌的套房、華廈大樓案件與透天別墅案件屋主錄製。每集約三分鐘，陪你在開車、散步或休息空檔，聽懂花蓮實價開價、自租空置止損、外地遠端管理、租客篩選與點交修繕實務，讓花蓮房東安心省心收租。節目專區與完整講稿重點請見官網 https://qqsegg.github.io/podcast/ ；免費評估自家門牌租金行情與包租代管方案，歡迎加入諺居官方 LINE @yangu（https://line.me/R/ti/p/@yangu）。</description>
     <itunes:author>諺居包租代管</itunes:author>
@@ -31,6 +31,32 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>EP02｜繼承老屋留著舊家具該清還是留？三分鐘避開退租點交與折舊糾紛</title>
+      <itunes:title>EP02｜繼承老屋留著舊家具該清還是留？三分鐘避開退租點交與折舊糾紛</itunes:title>
+      <link>https://qqsegg.github.io/podcast/#ep02</link>
+      <guid isPermaLink="false">yangu-podcast-ep02</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+      <description>花蓮市與吉安鄉的房東朋友們大家好，歡迎收聽花蓮房東語音電台第二集，我是陪你顧房子的在地房管顧問。不管你現在正在開車還是休息，給我三分鐘，我們來聊一個外地屋主常碰到的難題：繼承下來的花蓮老屋，留著家人用過的舊家具，到底該清掉，還是留著直接租？
+
+本集重點整理：
+1. 舊家具先做清留判斷，堪憂的趁空屋一次清運。
+2. 留下的設備，入住當天逐項拍照列清冊。
+3. 租約先寫明損壞與折舊原則。
+
+完整文字講稿與節目專區：https://qqsegg.github.io/podcast/#ep02
+延伸閱讀房東專欄：https://qqsegg.github.io/blog/hualien-landlord-note-92ce5e58/
+
+房子有人住，更要有人替你顧。諺居包租代管專營花蓮市與吉安鄉之獨立門牌的套房、華廈大樓案件與透天別墅案件包租與代管服務。想免費了解自家門牌實價行情或一對一評估方案，歡迎加入諺居官方 LINE @yangu（https://line.me/R/ti/p/@yangu），或至官網 https://qqsegg.github.io/ 預約。（諺居租賃住宅包租代管有限公司｜(113)花租登字第0022號）</description>
+      <content:encoded><![CDATA[<p>花蓮市與吉安鄉的房東朋友們大家好，歡迎收聽花蓮房東語音電台第二集，我是陪你顧房子的在地房管顧問。不管你現在正在開車還是休息，給我三分鐘，我們來聊一個外地屋主常碰到的難題：繼承下來的花蓮老屋，留著家人用過的舊家具，到底該清掉，還是留著直接租？</p><p>本集重點整理：<br/>1. 舊家具先做清留判斷，堪憂的趁空屋一次清運。<br/>2. 留下的設備，入住當天逐項拍照列清冊。<br/>3. 租約先寫明損壞與折舊原則。</p><p>完整文字講稿與節目專區：https://qqsegg.github.io/podcast/#ep02<br/>延伸閱讀房東專欄：https://qqsegg.github.io/blog/hualien-landlord-note-92ce5e58/</p><p>房子有人住，更要有人替你顧。諺居包租代管專營花蓮市與吉安鄉之獨立門牌的套房、華廈大樓案件與透天別墅案件包租與代管服務。想免費了解自家門牌實價行情或一對一評估方案，歡迎加入諺居官方 LINE @yangu（https://line.me/R/ti/p/@yangu），或至官網 https://qqsegg.github.io/ 預約。（諺居租賃住宅包租代管有限公司｜(113)花租登字第0022號）</p>]]></content:encoded>
+      <itunes:summary>花蓮市與吉安鄉的房東朋友們大家好，歡迎收聽花蓮房東語音電台第二集，我是陪你顧房子的在地房管顧問。不管你現在正在開車還是休息，給我三分鐘，我們來聊一個外地屋主常碰到的難題：繼承下來的花蓮老屋，留著家人用過的舊家具，到底該清掉，還是留著直接租？ 房子有人住，更要有人替你顧。</itunes:summary>
+      <enclosure url="https://qqsegg.github.io/podcast/audio/EP02.mp3" length="4404140" type="audio/mpeg" />
+      <itunes:duration>183</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://qqsegg.github.io/podcast/cover.jpg" />
+    </item>
     <item>
       <title>EP01｜591掛一個月租不掉先別降價！三分鐘抓出空置卡關點</title>
       <itunes:title>EP01｜591掛一個月租不掉先別降價！三分鐘抓出空置卡關點</itunes:title>
