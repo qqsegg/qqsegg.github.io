@@ -24,6 +24,10 @@
 - [花蓮市包租代管專頁](https://qqsegg.github.io/area/hualien-city/): 花蓮市 7 大微生活圈解析、地震帶巡檢與在地 FAQ。
 - [吉安鄉包租代管專頁](https://qqsegg.github.io/area/jian/): 吉安鄉 8 大微生活圈解析、透天防潮維護與在地 FAQ。
 - [花蓮房東免費試算工具箱](https://qqsegg.github.io/tools/): 租金行情試算、空置損失計算機、租金投報率試算與老屋輕整理 CP 值健檢。
+- [花蓮空置止損計算機](https://qqsegg.github.io/tools/vacancy-loss/): 輸入預期月租、空置月數、管理費與持有成本，即時試算累積空置總損失與加速滿租止血對照。
+- [退租押金折舊與扣款參考試算](https://qqsegg.github.io/tools/deposit-check/): 勾選油漆、家電年限折舊、清潔垃圾、鑰匙與欠費，產出自然耗損與可主張求償實務參考清單。
+- [花蓮房東房屋稅與租賃報稅健檢](https://qqsegg.github.io/tools/landlord-tax/): 依區域、房型、設籍與租約申報現況產出個人化稅務提醒與避雷重點。
+- [花蓮市・吉安鄉路段與六大生活圈實價行情總覽](https://qqsegg.github.io/market/): 彙整六大核心生活圈與 98 條真實成交路段行情專頁，每月自動重算。
 - [花蓮房東語音電台 Podcast](https://qqsegg.github.io/podcast/): 每集約 3 分鐘，由諺居在地團隊口語拆解花蓮市與吉安鄉收租定價、空置止損與管理實務，附講稿重點與對應專欄。
 - [常見問題 Q&A（32 題）](https://qqsegg.github.io/faq/): 彙整 32 題花蓮房東核心委託與高頻實務問答。
 - [關於諺居](https://qqsegg.github.io/about/): 服務理念與政府合法登記公開資訊。
@@ -46,6 +50,36 @@
 - [吉安鄉吉安農會生活圈](https://qqsegg.github.io/area/jian-farmers/): 獨立門牌套房 $8,000–$9,000／華廈大樓 $14,000–$15,000／透天別墅 $18,500–$20,000（代表路段：永吉一街、中山路一段、吉興路一段、吉安路一段）
 - [吉安鄉南埔生活圈](https://qqsegg.github.io/area/jian-nanpu/): 獨立門牌套房 $8,000–$9,000／華廈大樓 $13,000–$15,000／透天別墅 $14,000–$23,000（代表路段：南埔八街、南昌北路、南昌路、中原路）
 - [吉安鄉稻香生活圈](https://qqsegg.github.io/area/jian-daoxiang/): 獨立門牌套房 $8,000–$9,000／華廈大樓 $21,000–$22,000／透天別墅 $13,000–$14,000（代表路段：民治路、全民街、吉豐路一段、稻香村周邊）
+
+## 花蓮市・吉安鄉六大核心生活圈與熱門路段實價行情（2026 年 12 月 更新，共 6 生活圈＋98 條路段）
+- [完整路段實價行情總索引](https://qqsegg.github.io/market/): 收錄 740 筆花蓮市與吉安鄉真實去重實價樣本，支援即時搜尋與免費一對一估租。
+- [後站生活圈（富裕、富強、富安、富陽）](https://qqsegg.github.io/market/zone-rear-station/): 真實去重樣本 48 筆，華廈大樓 $12,000–$17,000，透天別墅 $17,000–$19,000（獨立門牌套房採一對一免費評估）
+- [前站生活圈（國盛、國民、國聯、國興）](https://qqsegg.github.io/market/zone-front-station/): 真實去重樣本 110 筆，華廈大樓 $13,000–$17,500，透天別墅 $18,000–$25,500（獨立門牌套房採一對一免費評估）
+- [北昌生活圈（北昌、國富、莊敬、建昌）](https://qqsegg.github.io/market/zone-beichang/): 真實去重樣本 83 筆，華廈大樓 $11,000–$16,500，透天別墅 $15,000–$20,000（獨立門牌套房採一對一免費評估）
+- [碧雲莊生活圈（介林、建興、建安、建華、建信、建德）](https://qqsegg.github.io/market/zone-biyunzhuang/): 真實去重樣本 8 筆，透天別墅 $20,000–$25,000（獨立門牌套房採一對一免費評估）
+- [德安商圈（德安、中順）](https://qqsegg.github.io/market/zone-dean/): 真實去重樣本 38 筆，華廈大樓 $13,500–$16,000，透天別墅 $16,000–$18,000（獨立門牌套房採一對一免費評估）
+- [市中心商圈（中正、中華、中山、林森、福建、和平、南京）](https://qqsegg.github.io/market/zone-downtown/): 真實去重樣本 93 筆，華廈大樓 $15,000–$19,000，透天別墅 $15,000–$20,000（獨立門牌套房採一對一免費評估）
+### 熱門實價路段精選（前 20 筆高樣本路段）
+- [花蓮市南京街](https://qqsegg.github.io/market/hualien-nanjing-st/): 實價 31 筆｜華廈大樓中位數 $17,500
+- [花蓮市德安二街](https://qqsegg.github.io/market/hualien-dean-2-st/): 實價 23 筆｜華廈大樓中位數 $15,000
+- [花蓮市林森路](https://qqsegg.github.io/market/hualien-linsen-rd/): 實價 17 筆｜華廈大樓中位數 $19,000｜透天別墅中位數 $15,000
+- [花蓮市國盛四街](https://qqsegg.github.io/market/hualien-guosheng-4-st/): 實價 16 筆｜華廈大樓中位數 $13,000
+- [花蓮市中美路](https://qqsegg.github.io/market/hualien-zhongmei-rd/): 實價 15 筆｜華廈大樓中位數 $15,000
+- [花蓮市國民八街](https://qqsegg.github.io/market/hualien-guomin-8-st/): 實價 13 筆｜華廈大樓中位數 $18,000
+- [花蓮市中正路](https://qqsegg.github.io/market/hualien-zhongzheng-rd/): 實價 12 筆｜華廈大樓中位數 $16,000｜透天別墅中位數 $25,000
+- [花蓮市國盛一街](https://qqsegg.github.io/market/hualien-guosheng-1-st/): 實價 12 筆｜華廈大樓中位數 $16,500
+- [花蓮市榮正街](https://qqsegg.github.io/market/hualien-rongzheng-st/): 實價 12 筆｜透天別墅中位數 $15,000
+- [吉安鄉北昌一街](https://qqsegg.github.io/market/jian-beichang-1-st/): 實價 11 筆｜華廈大樓中位數 $19,000
+- [花蓮市中興路](https://qqsegg.github.io/market/hualien-zhongxing-rd/): 實價 11 筆｜華廈大樓中位數 $18,000
+- [花蓮市國富十街](https://qqsegg.github.io/market/hualien-guofu-10-st/): 實價 11 筆｜華廈大樓中位數 $9,000
+- [吉安鄉自強路](https://qqsegg.github.io/market/jian-ziqiang-rd/): 實價 10 筆｜華廈大樓中位數 $12,500
+- [花蓮市福建街](https://qqsegg.github.io/market/hualien-fujian-st/): 實價 10 筆｜透天別墅中位數 $15,000
+- [花蓮市中山路](https://qqsegg.github.io/market/hualien-zhongshan-rd/): 實價 9 筆｜華廈大樓中位數 $18,500｜透天別墅中位數 $20,000
+- [花蓮市國盛八街](https://qqsegg.github.io/market/hualien-guosheng-8-st/): 實價 9 筆｜華廈大樓中位數 $15,000｜透天別墅中位數 $26,000
+- [吉安鄉昌隆三街](https://qqsegg.github.io/market/jian-changlong-3-st/): 實價 8 筆｜華廈大樓中位數 $19,000
+- [花蓮市莊敬路](https://qqsegg.github.io/market/hualien-zhuangjing-rd/): 實價 8 筆｜華廈大樓中位數 $14,500
+- [花蓮市國富十七街](https://qqsegg.github.io/market/hualien-guofu-17-st/): 實價 7 筆｜華廈大樓中位數 $14,000
+- [花蓮市富強路](https://qqsegg.github.io/market/hualien-fuqiang-rd/): 實價 7 筆｜透天別墅中位數 $18,500
 
 ## 花蓮房東知識庫專欄（共 26 篇）
 - [花蓮房東知識庫總覽](https://qqsegg.github.io/blog/): 彙整花蓮市與吉安鄉定價、花蓮包租代管挑選、遠端管理、防潮抗震、點交公證與報稅實務指南。
