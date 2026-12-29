@@ -2944,3 +2944,136 @@ li {
   border: 1px solid var(--navy);
   border-radius: var(--radius);
 }
+
+/* ==================== 花蓮房東免費 FB 社團低壓導流模組 ==================== */
+.fb-group-banner {
+  margin-top: 24px;
+  background: #F4F0E6;
+  border: 1px solid var(--navy);
+  border-left: 4px solid var(--amber);
+  border-radius: var(--radius);
+  padding: 22px 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.fb-group-banner.is-compact {
+  margin-top: 18px;
+  padding: 18px 18px;
+  gap: 14px;
+}
+
+.fb-group-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 2px 10px;
+  background: var(--surface);
+  border: 1px solid var(--amber);
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--amber-text);
+  margin-bottom: 8px;
+}
+
+.fb-group-title {
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--navy);
+  line-height: 1.38;
+  margin: 0 0 8px;
+}
+
+.fb-group-banner.is-compact .fb-group-title {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.fb-group-desc {
+  font-size: 16.5px;
+  line-height: 1.7;
+  color: var(--ink);
+  margin: 0;
+}
+
+.fb-group-cta-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.btn-fb-group {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #FFFFFF;
+  white-space: nowrap;
+}
+
+.btn-fb-group:hover {
+  background: var(--navy-deep);
+  border-color: var(--navy-deep);
+  color: var(--amber);
+}
+
+.fb-group-subnote {
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin: 0;
+  text-align: center;
+}
+
+.fb-group-funnel-strip {
+  margin-top: 20px;
+  padding: 16px 18px;
+  background: #F4F0E6;
+  border: 1px solid var(--navy-line-soft);
+  border-left: 3px solid var(--amber);
+  border-radius: var(--radius);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+}
+
+.fb-group-funnel-text {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink);
+  margin: 0;
+}
+
+.fb-group-funnel-text strong {
+  color: var(--navy);
+}
+
+@media (min-width: 720px) {
+  .fb-group-banner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 24px 26px;
+    gap: 24px;
+  }
+
+  .fb-group-banner.is-compact {
+    padding: 20px 22px;
+    gap: 20px;
+  }
+
+  .fb-group-cta-wrap {
+    min-width: 248px;
+  }
+
+  .fb-group-funnel-strip {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 16px 22px;
+    gap: 20px;
+  }
+
+  .fb-group-funnel-strip .btn {
+    width: auto;
+    min-width: 240px;
+  }
+}
