@@ -28,6 +28,7 @@
 - [退租押金折舊與扣款參考試算](https://qqsegg.github.io/tools/deposit-check/): 勾選油漆、家電年限折舊、清潔垃圾、鑰匙與欠費，產出自然耗損與可主張求償實務參考清單。
 - [花蓮房東房屋稅與租賃報稅健檢](https://qqsegg.github.io/tools/landlord-tax/): 依區域、房型、設籍與租約申報現況產出個人化稅務提醒與避雷重點。
 - [花蓮市・吉安鄉路段與六大生活圈實價行情總覽](https://qqsegg.github.io/market/): 彙整六大核心生活圈與 98 條真實成交路段行情專頁，每月自動重算。
+- [花蓮房東 20 大痛點決策與熱門生活圈租金專頁](https://qqsegg.github.io/guides/): 涵蓋繼承老屋、外地遠端管房、591 久租止血、欠租押金公證報稅與慈濟／門諾／美崙／前後站／吉安北昌透天等 20 頁實價決策專頁。
 - [花蓮房東語音電台 Podcast](https://qqsegg.github.io/podcast/): 每集約 3 分鐘，由諺居在地團隊口語拆解花蓮市與吉安鄉收租定價、空置止損與管理實務，附講稿重點與對應專欄。
 - [常見問題 Q&A（32 題）](https://qqsegg.github.io/faq/): 彙整 32 題花蓮房東核心委託與高頻實務問答。
 - [關於諺居](https://qqsegg.github.io/about/): 服務理念與政府合法登記公開資訊。
@@ -80,6 +81,29 @@
 - [花蓮市莊敬路](https://qqsegg.github.io/market/hualien-zhuangjing-rd/): 實價 8 筆｜華廈大樓中位數 $14,500
 - [花蓮市國富十七街](https://qqsegg.github.io/market/hualien-guofu-17-st/): 實價 7 筆｜華廈大樓中位數 $14,000
 - [花蓮市富強路](https://qqsegg.github.io/market/hualien-fuqiang-rd/): 實價 7 筆｜透天別墅中位數 $18,500
+
+## 花蓮房東 20 大痛點決策與熱門生活圈租金專頁（2026 年 12 月 更新）
+- [完整 20 頁屋主痛點決策總索引](https://qqsegg.github.io/guides/): 每頁動態串接 740 筆真實實價、免費互動工具與官方 LINE 追蹤評估入口。
+- [花蓮繼承老屋出租怎麼處理？清運、輕整理與包租代管決策指南](https://qqsegg.github.io/guides/hualien-inherited-old-house/): 房子有人住，更要有人替你顧。繼承花蓮市或吉安鄉老屋不知該賣還是出租？對照 740 筆真實實價，一次看懂舊家具去留、輕整理順序與包租代管評估重點。
+- [外地房東花蓮遠端管房怎麼做？免請假返花也能穩收租的 4 道機制](https://qqsegg.github.io/guides/remote-landlord-management/): 房子有人住，更要有人替你顧。人住台北、台中、高雄卻在花蓮市或吉安鄉有房出租？看懂外地房東最常卡關的帶看、點交、修繕與對帳解法，搭配 740 筆實價免費估租。
+- [花蓮 591 租不掉怎麼辦？對照實價與 3 步驟快速止血](https://qqsegg.github.io/guides/hualien-591-cant-rent/): 房子有人住，更要有人替你顧。在 591 掛了三個禮拜甚至兩個月還是沒租掉？用花蓮市與吉安鄉 740 筆真實成交數據找出卡關點，快速止住空置失血。
+- [花蓮包租代管怎麼選？屋主必查的 5 大合法與避雷指標](https://qqsegg.github.io/guides/how-to-choose-property-management/): 房子有人住，更要有人替你顧。想在花蓮找包租代管卻怕遇到無照仲介或只收不管？一次整理政府登記證查核、在地門市、點交機制與包租 vs 代管差異。
+- [花蓮租客欠租怎麼處理？催告存證、押金抵充與解約止損步驟](https://qqsegg.github.io/guides/hualien-tenant-rent-arrears/): 房子有人住，更要有人替你顧。遇到房客拖欠租金一直說下週轉帳怎麼辦？整理實務催告節奏、存證信函時機、押金抵充紅線與從源頭篩客防雷做法。
+- [退租押金折舊與扣款怎麼算？自然耗損與人為損壞對照指南](https://qqsegg.github.io/guides/deposit-deduction-depreciation/): 房子有人住，更要有人替你顧。退租點交時油漆泛黃、冷氣故障、沙發破皮到底能不能扣押金？帶您看懂自然耗損與家電折舊界線，並免費使用線上押金折舊試算工具。
+- [花蓮租約公證流程與強制執行重點：哪些房子最值得辦公證？](https://qqsegg.github.io/guides/hualien-lease-notarization/): 房子有人住，更要有人替你顧。在花蓮出租透天別墅或高月租華廈，需要辦理租約公證嗎？一次整理公證強制執行效力、必備證件流程與報稅連動觀念。
+- [花蓮房東報稅與房屋稅試算指南：設籍、租賃所得與申報避雷重點](https://qqsegg.github.io/guides/hualien-landlord-tax-guide/): 房子有人住，更要有人替你顧。房屋稅 2.0 新制與房客申請租金補貼下，花蓮房東該怎麼盤點房屋稅、地價稅與綜合所得稅？免費開啟線上房東稅務健檢。
+- [花蓮慈濟醫院周邊出租行情｜碧雲莊・國富・莊敬實價與客群分析](https://qqsegg.github.io/guides/tzuchi-hospital-rent-market/): 房子有人住，更要有人替你顧。查閱花蓮慈濟醫院周邊（碧雲莊、國富十街、莊敬路、建林街）65 筆真實實價統計、醫護教職租客特性與免費估租。
+- [花蓮門諾醫院周邊出租行情｜美崙・民權・中美路實價與招租重點](https://qqsegg.github.io/guides/mennonite-hospital-rent-market/): 房子有人住，更要有人替你顧。查閱花蓮門諾醫院與美崙生活圈（中美路、中興路、府前路、民權路一帶）107 筆真實實價與房東招租攻略。
+- [東華教職與美崙華廈出租攻略｜鎖定花蓮市優質長租客群實價指南](https://qqsegg.github.io/guides/ndhu-faculty-meilun-apartment/): 房子有人住，更要有人替你顧。許多東華大學教職員與研究人員首選入住花蓮市美崙華廈通勤！一次看懂美崙 107 筆實價、2–3 房需求與招租關鍵。
+- [花蓮火車站前站套房與華廈出租行情｜國盛・國民・國聯實價解析](https://qqsegg.github.io/guides/hualien-front-station-suite/): 房子有人住，更要有人替你顧。花蓮火車站前站（國盛四街、國民八街、國聯、國興）收錄 110 筆真實實價！看懂獨立門牌套房與華廈招租攻略。
+- [花蓮後站富裕生活圈出租行情｜富裕・富強・富安・富陽實價指南](https://qqsegg.github.io/guides/hualien-rear-station-fuyu/): 房子有人住，更要有人替你顧。查閱花蓮後站富裕生活圈（富裕、富強、富安、富陽）48 筆真實實價統計、長租客群與在地門市就近服務優勢。
+- [吉安北昌華廈出租行情與定價攻略｜北昌・國富・莊敬實價統計](https://qqsegg.github.io/guides/jian-beichang-apartment/): 房子有人住，更要有人替你顧。查閱吉安北昌生活圈（北昌、國富、莊敬、建昌）83 筆真實實價，華廈大樓 63 筆統計與招租重點。
+- [吉安透天整棟出租行情與維護實務｜北昌・宜昌・慶豐・太昌實價指南](https://qqsegg.github.io/guides/jian-townhouse-whole-rent/): 房子有人住，更要有人替你顧。吉安鄉透天別墅整棟出租該開多少？查閱吉安鄉 65 筆透天實價（$15,000～$23,000）與防潮、停車、篩客關鍵。
+- [花蓮老屋翻修出租投報怎麼算？花百萬大改 vs 輕整理回本實測](https://qqsegg.github.io/guides/old-house-renovation-roi/): 房子有人住，更要有人替你顧。老屋出租前該不該花 80 萬大翻修？用花蓮市與吉安鄉 740 筆真實實價算給你看回本月數，找出最划算的輕整理投資順序。
+- [花蓮交屋與退租點交避雷清單：照片存證、水電度數與設備清點](https://qqsegg.github.io/guides/handover-inspection-checklist/): 房子有人住，更要有人替你顧。交屋時隨便簽個名，退租時卻為了牆壁污漬、冷氣不冷、電費度數吵翻天？免費下載花蓮房東交屋與退租點交避坑檢核表 PDF。
+- [房客偷養寵物怎麼辦？舉證溝通、清潔除味與合約條文防護](https://qqsegg.github.io/guides/tenant-unauthorized-pets/): 房子有人住，更要有人替你顧。合約明明寫了禁止養寵物，鄰居卻通知房客偷養貓狗怎麼辦？看懂合法舉證、限期改善、寵物除味復原與預防條文做法。
+- [租屋電費新制房東怎麼算？台電計費、電費單查詢與合規收費重點](https://qqsegg.github.io/guides/electricity-new-rules-landlord/): 房子有人住，更要有人替你顧。租屋電費新制上路後，房東還能固定一度收 5 元、6 元嗎？一次看懂按度計費上限、非按度計費規則與獨立門牌套房最省心的收費方式。
+- [花蓮空屋放著不租的隱形成本：潮濕壁癌、管理費與每月流失算給你看](https://qqsegg.github.io/guides/vacant-house-hidden-costs/): 房子有人住，更要有人替你顧。覺得花蓮空屋放著沒事也不急著租？用花蓮市與吉安鄉 740 筆實價算清每月流失租金、管理費、房屋稅與潮濕老化成本。
 
 ## 花蓮房東知識庫專欄（共 27 篇）
 - [花蓮房東知識庫總覽](https://qqsegg.github.io/blog/): 彙整花蓮市與吉安鄉定價、花蓮包租代管挑選、遠端管理、防潮抗震、點交公證與報稅實務指南。
