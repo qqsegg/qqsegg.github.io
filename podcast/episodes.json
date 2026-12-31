@@ -7,8 +7,8 @@
     "duration": "約 3 分鐘",
     "has_youtube": false,
     "youtube_url": "",
-    "audio_url": "https://qqsegg.github.io/podcast/audio/EP03.mp3",
-    "rss_url": "https://qqsegg.github.io/podcast.xml",
+    "audio_url": "https://yangu.com.tw/podcast/audio/EP03.mp3",
+    "rss_url": "https://yangu.com.tw/podcast.xml",
     "related_blog_slug": "",
     "url": "/podcast/#ep03"
   },
@@ -20,8 +20,8 @@
     "duration": "約 3 分鐘",
     "has_youtube": true,
     "youtube_url": "https://www.youtube.com/watch?v=oDMA2PTVNws",
-    "audio_url": "https://qqsegg.github.io/podcast/audio/EP02.mp3",
-    "rss_url": "https://qqsegg.github.io/podcast.xml",
+    "audio_url": "https://yangu.com.tw/podcast/audio/EP02.mp3",
+    "rss_url": "https://yangu.com.tw/podcast.xml",
     "related_blog_slug": "hualien-landlord-note-92ce5e58",
     "url": "/podcast/#ep02"
   },
@@ -33,8 +33,8 @@
     "duration": "約 3 分鐘",
     "has_youtube": true,
     "youtube_url": "https://www.youtube.com/watch?v=0XNMGA8g-6Y",
-    "audio_url": "https://qqsegg.github.io/podcast/audio/EP01.mp3",
-    "rss_url": "https://qqsegg.github.io/podcast.xml",
+    "audio_url": "https://yangu.com.tw/podcast/audio/EP01.mp3",
+    "rss_url": "https://yangu.com.tw/podcast.xml",
     "related_blog_slug": "hualien-591-vacancy-three-stage-diagnosis",
     "url": "/podcast/#ep01"
   }

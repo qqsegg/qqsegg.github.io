@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://qqsegg.github.io/sitemap.xml
+Sitemap: https://yangu.com.tw/sitemap.xml
